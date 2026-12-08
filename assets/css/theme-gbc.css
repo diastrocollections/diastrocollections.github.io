@@ -24,6 +24,9 @@
   --font-mono: 'Martian Mono', monospace;
 
   --card-radius: 20px;
+  /* Game Boy Color boxes are near-square (mean w/h 1.001 over the 100 scans
+     in assets/img/boxart/gbc/), like the Game Boy's */
+  --card-art-ratio: 1 / 1;
   --note-radius: 20px;
   --control-radius: var(--radius-pill);
   --hero-border: 3px solid var(--line);
@@ -128,7 +131,6 @@
 }
 
 .hero {
-  padding-top: clamp(64px, 10vw, 100px);
   background: linear-gradient(160deg, hsl(280 80% 96% / 0.9), transparent 55%), var(--bg);
 }
 
@@ -623,6 +625,49 @@
      raised to the middle of the much taller Fredoka figures instead of sharing
      their baseline. In em, so the raise follows the label's size. */
   translate: 0 -0.2em;
+}
+
+/* ---------- Box art ---------- */
+
+/* The tile takes the theme's rounded corners like the cards around it;
+   overflow: hidden keeps the scan inside the radius. */
+.card-art {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Box-art viewer: the theme's rounded chapter-coloured frame with a
+   surface panel inset by 2px, like a card face. The dialog stays
+   position: fixed — that is the UA style that centers it, and ::before
+   anchors against it. */
+.art-dialog {
+  isolation: isolate;
+  border: 0;
+  border-radius: var(--card-radius);
+  padding: 20px;
+  background: hsl(var(--hue) var(--sat) var(--lig));
+  box-shadow: none;
+}
+
+.art-dialog::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 2px;
+  background: var(--surface);
+  border-radius: calc(var(--card-radius) - 2px);
+}
+
+/* The close button joins the Dual Mode badge as a black cartridge. */
+.art-close {
+  border: 0;
+  background: var(--cart-body);
+  color: var(--cart-ink);
+}
+
+.art-close:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* ---------- Footer ---------- */

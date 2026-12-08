@@ -17,6 +17,10 @@
  *   SS_SSPASSWORD   optional: password for that account
  *   SS_SYSTEMID     optional: override the systemeid lookup (probe shows it)
  *
+ * Requires Node and the cwebp binary (e.g. `brew install webp`) — the only
+ * dependency beyond Node itself. ScreenScraper only ever serves PNG, so
+ * every downloaded scan is converted to WebP locally before it is saved.
+ *
  * Commands (platform is a data/<platform>.json id, e.g. "nes"):
  *   probe <platform>   verify credentials and the API's response shapes; run
  *                      this first — it prints everything needed to adapt the
@@ -26,12 +30,22 @@
  *                      the printed report (and the git diff) before keeping
  *                      the suggestions; flagged matches need a manual check.
  *   fetch <platform>   for every game with an ssGameId, download its box art
- *                      (region fallback: eu, uk, wor, us), save it to
+ *                      (region fallback: eu, uk, wor, us), save it as WebP to
  *                      assets/img/boxart/<platform>/ and record the local
- *                      path in the game's "art" property. Skips art that is
- *                      already on disk, so it is safe to re-run. A game may
- *                      set "ssRegion": "de" (or any ScreenScraper region) to
+ *                      path in the game's "art" property and the chosen
+ *                      region in "artRegion". Skips art that is already on
+ *                      disk, so it is safe to re-run. A game may set
+ *                      "ssRegion": "de" (or any ScreenScraper region) to
  *                      prefer that region's scan over the fallback order.
+ *   webpify <platform> convert art that is already on disk from PNG to WebP
+ *                      with the same conversion fetch uses, and update the
+ *                      "art" paths. With credentials it also audits each
+ *                      game's region: the fetch's region choice is replayed
+ *                      against the current API data, the current scan is
+ *                      byte-compared with the file on disk (mediaJeu.php is
+ *                      deterministic), and the verified region is recorded
+ *                      in "artRegion". Scans that no longer match are still
+ *                      converted but flagged in the report.
  *   search <platform> <terms...>
  *                      one-off candidate search: prints the id and regional
  *                      names of the top 10 matches, to fill in ssGameId
@@ -44,7 +58,9 @@
  * knobs are documented in tools/README.md.
  */
 
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -53,6 +69,10 @@ const API = 'https://api.screenscraper.fr/api2/';
 const REGION_FALLBACK = ['eu', 'uk', 'wor', 'us'];
 const MEDIA_TYPE = 'box-2D';
 const MAXWIDTH = 400;
+// ScreenScraper serves PNG only, so scans are converted locally with cwebp.
+// q95 with sharp_yuv keeps box scans free of visible artifacts at a fifth
+// of the PNG size; see tools/README.md before changing these.
+const WEBP_ARGS = ['-q', '95', '-sharp_yuv'];
 const THROTTLE_MS = 800;
 const MATCH_AUTO = 0.9;
 const MATCH_REVIEW = 0.75;
@@ -61,6 +81,8 @@ const MATCH_REVIEW = 0.75;
 const SYSTEM_NAMES = {
   nes: ['nintendo entertainment system', 'nes'],
   gameboy: ['game boy', 'nintendo game boy'],
+  gbc: ['game boy color', 'nintendo game boy color'],
+  snes: ['super nintendo entertainment system', 'super nintendo', 'snes'],
 };
 
 const creds = {
@@ -234,6 +256,23 @@ function writeData(file, data) {
   writeFileSync(file, JSON.stringify(data, null, 2));
 }
 
+// Assign game[key] = value, inserting a brand-new key next to its siblings
+// ("artRegion" right after "art") instead of at the end of the object, so
+// the data files keep their grouping and the diffs stay readable.
+function setGameProp(game, key, value, after) {
+  if (key in game || !(after in game)) {
+    game[key] = value;
+    return;
+  }
+  const rebuild = {};
+  for (const [k, v] of Object.entries(game)) {
+    rebuild[k] = v;
+    if (k === after) rebuild[key] = value;
+  }
+  for (const k of Object.keys(game)) delete game[k];
+  Object.assign(game, rebuild);
+}
+
 function eachGame(data) {
   const games = [];
   for (const chapter of data) {
@@ -288,6 +327,23 @@ async function downloadMedia(url) {
     if (attempt >= 3) throw new Error('media download HTTP ' + res.status + ' — ' + target.href);
     progress('    … media download HTTP ' + res.status + ', retrying (' + attempt + ')');
     await sleep(1000 * attempt);
+  }
+}
+
+// Convert an in-memory PNG to WebP with cwebp. Returns null when cwebp is
+// not installed (the caller then keeps the PNG, and webpify can migrate it
+// later once cwebp is available).
+function pngToWebp(buffer, stem) {
+  const tmp = join(tmpdir(), 'boxart-' + stem + '-' + process.pid + '.png');
+  const out = tmp.replace(/\.png$/, '.webp');
+  try {
+    writeFileSync(tmp, buffer);
+    execFileSync('cwebp', [...WEBP_ARGS, '-quiet', tmp, '-o', out]);
+    return readFileSync(out);
+  } catch {
+    return null;
+  } finally {
+    for (const path of [tmp, out]) { try { unlinkSync(path); } catch {} }
   }
 }
 
@@ -513,11 +569,17 @@ async function fetchArt(platform) {
     if (!chosen) chosen = medias[0]; // any region beats no art; the report shows it
     const res = await downloadMedia(chosen.url);
     const type = res.headers.get('content-type') || '';
-    const ext = type.includes('png') ? 'png' : type.includes('webp') ? 'webp' : 'jpg';
+    let ext = type.includes('png') ? 'png' : type.includes('webp') ? 'webp' : 'jpg';
+    let buffer = Buffer.from(await res.arrayBuffer());
+    if (ext === 'png') {
+      const webp = pngToWebp(buffer, platform + '-' + id);
+      if (webp) { buffer = webp; ext = 'webp'; }
+      else progress('    … cwebp not found, keeping the PNG (run webpify once it is installed)');
+    }
     const name = id + '.' + ext;
-    const buffer = Buffer.from(await res.arrayBuffer());
     writeFileSync(join(dir, name), buffer);
     game.art = 'img/boxart/' + platform + '/' + name;
+    if (chosen.region) setGameProp(game, 'artRegion', chosen.region, 'art');
     existing.add(name);
     progress(tag + game.title + ' → ' + name + ' (' + (chosen.region || '?') + ', ' + ((buffer.length / 1024) | 0) + ' KB)');
     rows.push([game.title, name, (chosen.region || '?') + ' ' + ((buffer.length / 1024) | 0) + ' KB']);
@@ -534,6 +596,173 @@ async function fetchArt(platform) {
   }
   console.log('\nRegion fallback order: ' + REGION_FALLBACK.join(' > ') +
     '. Files without a listed region fell outside it; check those.');
+}
+
+// Convert art that is already on disk from PNG to WebP with the same
+// settings fetch uses. With credentials it doubles as the region audit:
+// the fetch's region choice is replayed against the current API data and
+// the current ScreenScraper scan is byte-compared with the file on disk
+// (mediaJeu.php is deterministic — same request, same bytes), so a verified
+// "artRegion" provably describes the file in the repository. A scan that no
+// longer matches is still converted — the file on disk is what the site
+// shows — but flagged in the report instead of getting a region recorded.
+//
+// The run is resumable: data is saved every 10 games, files are looked up by
+// their id stem rather than by game.art (a stopped run converts before it
+// writes, so the disk is ahead of the data), and games that already have a
+// WebP with a recorded region are skipped. A stopped run therefore loses at
+// most the game it was in the middle of.
+async function webpify(platform) {
+  const { file, data } = readData(platform);
+  const dir = join(ROOT, 'assets', 'img', 'boxart', platform);
+  const canAudit = Boolean(creds.devid && creds.devpassword);
+  const systemId = canAudit ? await findSystemId(platform) : null;
+  const onDiskFiles = new Set(readdirSync(dir));
+  const games = eachGame(data);
+  const rows = [];
+  let converted = 0;
+  let verified = 0;
+  let flagged = 0;
+  let bytesBefore = 0;
+  let bytesAfter = 0;
+  let processed = 0;
+  let seen = 0;
+
+  const findArt = (game) => {
+    if (game.ssGameId) {
+      const byId = [...onDiskFiles].find((f) => f.startsWith(String(game.ssGameId) + '.'));
+      if (byId) return byId;
+    }
+    const name = game.art ? game.art.split('/').pop() : null;
+    return name && onDiskFiles.has(name) ? name : null;
+  };
+
+  for (const game of games) {
+    seen++;
+    const tag = '[' + String(seen).padStart(3) + '/' + games.length + '] ';
+    const fileName = findArt(game);
+    if (!fileName) {
+      flagged++;
+      rows.push([game.title, '—', game.art ? 'file missing on disk' : 'no art']);
+      progress(tag + game.title + ' — ' + (game.art ? 'art file missing on disk' : 'no art'));
+      continue;
+    }
+    // A run stopped between writing the WebP and unlinking the PNG leaves a
+    // stray PNG next to its converted WebP; drop the leftover.
+    if (fileName.endsWith('.webp')) {
+      const stray = fileName.replace(/\.webp$/, '.png');
+      if (onDiskFiles.has(stray)) {
+        try { unlinkSync(join(dir, stray)); onDiskFiles.delete(stray); } catch {}
+      }
+    }
+    const isWebp = fileName.endsWith('.webp');
+    game.art = 'img/boxart/' + platform + '/' + fileName;
+    if (isWebp && game.artRegion) {
+      rows.push([game.title, fileName, 'already WebP (' + game.artRegion + ')']);
+      continue;
+    }
+
+    const onDisk = readFileSync(join(dir, fileName));
+    bytesBefore += onDisk.length;
+    let region = game.artRegion || null;
+    let status = 'converted';
+    if (!canAudit) {
+      status = 'converted (no credentials: region audit skipped)';
+    } else if (!game.ssGameId) {
+      status = 'converted (no ssGameId to audit)';
+      flagged++;
+    } else {
+      try {
+        const info = await api('jeuInfos.php', { gameid: String(game.ssGameId), systemeid: systemId });
+        const gameInfo = info?.jeu || info?.response?.jeu || info?.game || null;
+        const medias = (gameInfo?.medias || []).filter((m) => m.type === MEDIA_TYPE);
+        const chain = game.ssRegion
+          ? [game.ssRegion, ...REGION_FALLBACK.filter((r) => r !== game.ssRegion)]
+          : REGION_FALLBACK;
+        let chosen = null;
+        for (const regionOption of chain) {
+          chosen = medias.find((m) => m.region === regionOption);
+          if (chosen) break;
+        }
+        if (!chosen) chosen = medias[0];
+        if (chosen?.region) {
+          const res = await downloadMedia(chosen.url);
+          const fresh = Buffer.from(await res.arrayBuffer());
+          // The file on disk may already be the converted WebP (a stopped
+          // run), so compare like with like: cwebp is deterministic, thus
+          // webp(fresh PNG) equals the on-disk WebP iff the scans are equal.
+          let same;
+          if (isWebp) {
+            const freshWebp = pngToWebp(fresh, platform + '-' + String(game.ssGameId) + '-fresh');
+            same = Boolean(freshWebp) && freshWebp.equals(onDisk);
+          } else {
+            same = fresh.equals(onDisk);
+          }
+          if (same) {
+            region = chosen.region;
+            verified++;
+            status = (isWebp ? 'audited' : 'converted') + ' (' + chosen.region + ', verified)';
+          } else {
+            region = game.artRegion || null;
+            flagged++;
+            status = (isWebp ? 'audited' : 'converted') + ' — REVIEW: the current ' +
+              chosen.region + ' scan differs from the file on disk; region not recorded';
+          }
+        } else {
+          flagged++;
+          status = (isWebp ? 'audited' : 'converted') + ' — REVIEW: no ' + MEDIA_TYPE + ' media on ScreenScraper any more';
+        }
+      } catch (err) {
+        region = game.artRegion || null;
+        flagged++;
+        status = (isWebp ? 'audited' : 'converted') + ' — REVIEW: audit failed (' + err.message + ')';
+      }
+    }
+
+    let webp = onDisk;
+    let name = fileName;
+    if (!isWebp) {
+      webp = pngToWebp(onDisk, platform + '-' + fileName.replace(/\.png$/, ''));
+      if (!webp) {
+        rows.push([game.title, fileName, 'cwebp failed — kept the PNG']);
+        progress(tag + game.title + ' — cwebp failed, kept the PNG');
+        continue;
+      }
+      name = fileName.replace(/\.png$/, '.webp');
+      writeFileSync(join(dir, name), webp);
+      unlinkSync(join(dir, fileName));
+      onDiskFiles.delete(fileName);
+      onDiskFiles.add(name);
+      game.art = 'img/boxart/' + platform + '/' + name;
+      converted++;
+    }
+    bytesAfter += webp.length;
+    if (region) setGameProp(game, 'artRegion', region, 'art');
+    progress(tag + game.title + ' → ' + name + ' (' + status + ', ' + ((webp.length / 1024) | 0) + ' KB)');
+    rows.push([game.title, name, status + ' ' + ((webp.length / 1024) | 0) + ' KB']);
+    // Save as we go, so a stopped run keeps everything it verified so far.
+    processed++;
+    if (processed % 10 === 0) writeData(file, data);
+  }
+
+  writeData(file, data);
+  const width = 38;
+  console.log('\n' + platform + ': converted ' + converted + ' scans to WebP' +
+    (canAudit ? ', region verified for ' + verified + (flagged ? ', ' + flagged + ' flagged for review' : '') : '') +
+    ' — ' + (bytesBefore / 1048576).toFixed(1) + ' MB → ' + (bytesAfter / 1048576).toFixed(1) + ' MB');
+  for (const [title, file2, status] of rows) {
+    console.log(
+      (title.length > width ? title.slice(0, width - 1) + '…' : title).padEnd(width + 2) +
+      String(file2).padEnd(22) + status
+    );
+  }
+  if (!canAudit) {
+    console.log('\nRegion audit skipped: run again with SS_DEVID / SS_DEVPASSWORD to also' +
+      '\nverify each scan against ScreenScraper and record its region in "artRegion".');
+  } else if (flagged) {
+    console.log('\nCheck the REVIEW lines before committing: the region of those scans' +
+      '\ncould not be confirmed against the current ScreenScraper data.');
+  }
 }
 
 async function search(platform, queries) {
@@ -588,9 +817,10 @@ const [command, platform = 'nes', ...rest] = process.argv.slice(2);
 if (command === 'probe') await probe(platform);
 else if (command === 'ids') await ids(platform);
 else if (command === 'fetch') await fetchArt(platform);
+else if (command === 'webpify') await webpify(platform);
 else if (command === 'search') await search(platform, rest);
 else if (command === 'info') await info(platform, rest);
 else {
-  console.error('Usage: node tools/boxart.mjs <probe|ids|fetch|search|info> <platform> [search terms...]');
+  console.error('Usage: node tools/boxart.mjs <probe|ids|fetch|webpify|search|info> <platform> [search terms...]');
   process.exit(1);
 }

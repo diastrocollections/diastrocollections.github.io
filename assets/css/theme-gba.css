@@ -104,14 +104,15 @@
 }
 
 .hero {
-  padding-top: clamp(64px, 10vw, 100px);
-  padding-bottom: clamp(150px, 20vw, 210px);
   border-bottom: 4px solid var(--accent);
 }
 
 .hero .wrap {
   position: relative;
   z-index: 2;
+  /* clearance for the mode-7 floor anchored to the hero's bottom edge;
+     the hero's padding itself comes from base.css */
+  margin-bottom: clamp(84px, 17vw, 160px);
 }
 
 /* Mode-7 floor, scrolling toward you */
@@ -372,6 +373,11 @@
       light-dark(oklch(from hsl(var(--hue) var(--sat) var(--lig)) min(l, 0.5) c h), oklch(from hsl(var(--hue) var(--sat) var(--lig)) max(l, 0.78) c h)),
       light-dark(oklch(from hsl(var(--hue) var(--sat) var(--lig)) min(l, 0.4) c h), oklch(from hsl(var(--hue) var(--sat) var(--lig)) max(l, 0.66) c h)));
   }
+}
+
+.chapter-title {
+  /* Decreased the large clamp from 2xl to xl due to large font. */
+  font-size: clamp(var(--text-lg), 2.4vw, var(--text-xl));
 }
 
 .chapter-tag {

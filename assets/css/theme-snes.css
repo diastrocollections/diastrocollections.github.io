@@ -26,6 +26,9 @@
   --card-radius: 12px;
   --note-radius: 12px;
   --control-radius: 10px;
+  /* Landscape SNES boxes, not base.css's 5:7 portrait. Measured from the 100
+     fetched scans: median 1.37:1 (94 of 100 at 1.37), so 11/8. */
+  --card-art-ratio: 11 / 8;
 
   --btn-a: #E8474C;
   --btn-b: #F2C94C;
@@ -122,7 +125,8 @@
 /* Hero: a parallax 16-bit sky, four face buttons that take turns being pressed */
 .hero {
   isolation: isolate;
-  min-height: clamp(460px, 54vw, 580px);
+  /* On wide screens this floor — not the content — sets the hero's height. */
+  min-height: clamp(428px, 54vw, 548px);
   background: linear-gradient(180deg, var(--sky-a) 0%, var(--sky-b) 100%);
   border-bottom: 10px solid transparent;
   border-image: var(--stripe) 1;
@@ -279,7 +283,7 @@
 }
 
 .hero h1 {
-  font-size: clamp(2.3rem, 6.2vw, 4.3rem);
+  font-size: clamp(2.3rem, 6.2vw, 3.4rem);
   line-height: 1.04;
   max-width: 15ch;
   letter-spacing: 0.005em;
@@ -320,16 +324,18 @@
 }
 
 .hero-meta .stat {
-  padding: 10px 18px 12px;
+  padding: 6px 20px 8px;
 }
 
 .hero-meta .num {
   color: var(--win-gold);
   text-shadow: 2px 2px 0 #0B1050;
+  font-size: calc(var(--text-2xl)*1);
 }
 
 .hero-meta .label {
   color: #C9D0FF;
+  translate: 0 -4px;
 }
 
 .note-card {
@@ -441,8 +447,8 @@
   background: var(--c-skirt);
 }
 
-.pb > span,
-.chapter-num > .chapter-num-text {
+.pb>span,
+.chapter-num>.chapter-num-text {
   position: relative;
   z-index: 2;
   /* centred on the cap, not on cap + skirt: a bottom margin of m moves a
@@ -455,7 +461,8 @@
 
 .pb {
   --size: 90px;
-  --skirt: 8px;      /* how much skirt shows below the cap at rest */
+  --skirt: 8px;
+  /* how much skirt shows below the cap at rest */
   --c: var(--btn-a);
   --press-delay: 0s;
   font-size: 2.2rem;
@@ -468,7 +475,7 @@
 
 /* the cap and its letter sink onto the skirt */
 .pb::before,
-.pb > span {
+.pb>span {
   animation: press 4s ease var(--press-delay) infinite;
 }
 
@@ -493,7 +500,7 @@
   color: #4A3A00;
 }
 
-.pb.b > span {
+.pb.b>span {
   text-shadow: 0 2px 0 rgba(255, 255, 255, 0.35);
 }
 
@@ -548,7 +555,7 @@
   .cloud,
   .hill,
   .pb::before,
-  .pb > span,
+  .pb>span,
   .note-card::after {
     animation: none;
   }
@@ -623,7 +630,8 @@
 }
 
 .chapter-title {
-  font-size: clamp(1.5rem, 3.4vw, 2.3rem);
+  /* Base clamp scaled up from md>xl to xl>2xl, with same vw. */
+  font-size: clamp(var(--text-xl), 2.4vw, var(--text-2xl));
   line-height: 1.08;
   text-shadow: 3px 3px 0 hsl(var(--hue) var(--sat-soft) calc(var(--lig-soft) - 6%));
 
@@ -633,7 +641,7 @@
   border-radius: 6px;
   border: 2px solid hsl(var(--hue) var(--sat) var(--lig));
   font-weight: 700;
-  padding: 5px 10px 2px;
+  padding: 5px 10px 3px;
 }
 
 .chapter-blurb {
@@ -644,10 +652,15 @@
 .chapter-blurb::after {
   content: "";
   display: block;
-  height: 8px;
+  height: 5px;
   margin-top: 24px;
-  background: repeating-linear-gradient(90deg, hsl(var(--hue) var(--sat) var(--lig)) 0 14px, transparent 14px 20px);
-  clip-path: polygon(0 0, 100% 0, 100% 50%, calc(100% - 4px) 50%, calc(100% - 4px) 100%, 0 100%);
+  /* One 14px-on/6px-off tile repeated with `round`: the tile is scaled so a
+     whole number fits the width, so the right edge always lands on a gap
+     and an "on" segment is never clipped mid-dash, whatever the screen
+     width (8 Dec 2026; the old clip-path notch is removed with it). */
+  background-image: linear-gradient(90deg, hsl(var(--hue) var(--sat) var(--lig)) 0 14px, transparent 14px 20px);
+  background-size: 20px 100%;
+  background-repeat: round;
   opacity: 0.9;
 }
 
@@ -659,10 +672,10 @@
 .card {
   border: 3px solid var(--edge);
   border-radius: 8px;
-  box-shadow: 5px 5px 0 hsl(var(--hue) var(--sat) var(--lig));
+  /* Via --card-shadow (not box-shadow) so the shared no-hover rule on
+     box-art cards can keep this shadow on hover instead of deleting it. */
+  --card-shadow: 5px 5px 0 hsl(var(--hue) var(--sat) var(--lig));
   padding-top: 16px;
-  --card-hover-transform: translate(-2px, -2px);
-  --card-hover-shadow: 8px 8px 0 hsl(var(--hue) var(--sat) var(--lig));
 }
 
 .card-idx {
@@ -691,6 +704,94 @@
   font-weight: 400;
   font-size: 1.06rem;
   line-height: 1.2;
+}
+
+/* ---------- Box art ---------- */
+
+/* Landscape boxes get a 50/50 card, the same at every card width (base's
+   440px wide-card mode stays off): the number chip takes a full-width row
+   above, the art and the title/meta column share the middle row, and the
+   blurb spans the full width below. The text column (collection.js's
+   .card-top-side) becomes display: contents, so the head and .card-top-main
+   take their grid areas as-is — no unwrapping needed. The .card-head wrapper
+   exists only on badge cards; badge-less cards get a bare .card-idx, and
+   both take the same area. */
+.card-top {
+  /* minmax(0, …fr): plain fr tracks carry an auto minimum, and the head row
+     spanning both would then distort them, shrinking the art tile. */
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas:
+    "head head"
+    "art main"
+    "blurb blurb";
+  row-gap: 8px;
+}
+
+.card-top-side {
+  display: contents;
+}
+
+.card-top-side > .card-head,
+.card-top-side > .card-idx {
+  grid-area: head;
+  /* grid items stretch by default; stated explicitly so the bar spans the
+     full head row on every card, badge or not. */
+  justify-self: stretch;
+  margin-bottom: 6px;
+}
+
+/* On badge cards the head row runs the number bar right up to the badge:
+   the bar grows into the free space and the badge sits at the row's right
+   end. Badge-less cards have a bare .card-idx that already stretches across
+   the whole head row above. */
+.card-top-side > .card-head {
+  justify-content: space-between;
+}
+
+.card-top-side > .card-head > .card-idx {
+  flex: 1 1 auto;
+}
+
+.card-art {
+  grid-area: art;
+  align-self: start;
+}
+
+.card-top-side > .card-top-main {
+  grid-area: main;
+}
+
+.card-top > .card-blurb {
+  grid-area: blurb;
+  margin-top: 6px;
+}
+
+/* The tile takes the card language: rounded like the card, art clipped inside. */
+.card-art {
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Box-art viewer: a chunky pixel window like a card, framed in the clicked
+   chapter's colour with the theme's hard shadow. */
+.art-dialog {
+  border: 3px solid var(--edge);
+  border-radius: 8px;
+  padding: 20px;
+  background: var(--surface);
+  box-shadow: 5px 5px 0 hsl(var(--hue) var(--sat) var(--lig));
+}
+
+.art-close {
+  border: 0;
+  border-radius: 6px;
+  background: var(--edge);
+  color: #fff;
+}
+
+.art-close:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* Footer */

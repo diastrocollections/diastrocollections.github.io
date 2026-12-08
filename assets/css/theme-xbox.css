@@ -263,13 +263,14 @@
 /* Fill behind the chapter number and card index pills. Its lightness is capped
    in light mode (white text) and floored in dark mode (dark text), so the
    number reads at 4.5:1 on every chapter colour. */
-.chapter { --chapter-fill: hsl(var(--hue) var(--sat) var(--lig)); }
+.chapter {
+  --chapter-fill: hsl(var(--hue) var(--sat) var(--lig));
+}
 
 @supports (color: light-dark(red, red)) and (color: oklch(from red l c h)) {
   .chapter {
-    --chapter-fill: light-dark(
-      oklch(from hsl(var(--hue) var(--sat) var(--lig)) min(l, 0.52) c h),
-      oklch(from hsl(var(--hue) var(--sat) var(--lig)) max(l, 0.62) c h));
+    --chapter-fill: light-dark(oklch(from hsl(var(--hue) var(--sat) var(--lig)) min(l, 0.52) c h),
+        oklch(from hsl(var(--hue) var(--sat) var(--lig)) max(l, 0.62) c h));
   }
 }
 
@@ -286,6 +287,8 @@
 }
 
 .chapter-title {
+  /* Slightly decreased large clamp due to large font and uppercase. */
+  font-size: clamp(var(--text-lg), 2.4vw, calc(var(--text-xl) * 1.15));
   text-transform: uppercase;
   letter-spacing: 0.02em;
 }

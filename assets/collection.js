@@ -9,12 +9,16 @@
  * Optional: data-glyphs='[{"ch":"△","color":"#2FA84F"}, ...]' cycles a small
  * colored glyph badge through chapters/cards in that order (used by PS1).
  *
- * Optional: data-boxart (a bare attribute) wraps the card's number, title and
- * meta around a portrait box-art tile in the card's top-left (the blurb stays
- * full width below). The tile is a styled placeholder; real art is filled in
+ * Optional: data-boxart (a bare attribute) lays the card out as a grid: a
+ * portrait box-art tile in the card's top-left, with the number/head, title
+ * and meta beside it in a .card-top-side column (the blurb stays full width
+ * below). A theme can turn that column into display: contents so the head
+ * becomes a direct child of the .card-top grid and can be placed in its own
+ * row — theme-snes.css does, for landscape boxes. The tile is a styled placeholder; real art is filled in
  * later, per Collection. When a game has both art and an ssGameId, the tile
  * opens the box-art viewer: a modal showing the art larger, with a caption
- * crediting ScreenScraper and linking to the game's entry there.
+ * naming the game and its art region, and linking to the game's ScreenScraper
+ * entry and the site's license section.
  *
  * The page itself only needs to provide these elements (ids/classes):
  *   #chapters      - empty container the chapters render into
@@ -54,8 +58,12 @@
   }
   var BOXART = scriptEl.getAttribute('data-boxart') !== null;
 
+  // "../data/nes.json" → "../", the base for links to other site pages (the
+  // box-art viewer's Copyright link points into the How it's made page).
+  var PAGE_BASE = dataSrc ? dataSrc.replace(/data\/[^/]+$/, '') : '';
+
   // "../data/nes.json" → "../assets/", the base for game.art paths written by
-  // tools/boxart.mjs (e.g. "img/boxart/nes/4023.png").
+  // tools/boxart.mjs (e.g. "img/boxart/nes/4023.webp").
   var ASSET_BASE = dataSrc ? dataSrc.replace(/data\/[^/]+$/, 'assets/') : '';
 
   var romanNumerals = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
@@ -136,7 +144,11 @@
           // broken image removes itself so the placeholder shows instead.
           // The blurb sits inside .card-top so the grid can move it around:
           // spanning the full width below on narrow cards, but flowing in the
-          // text column beside the art on wide single-column cards.
+          // text column beside the art on wide single-column cards. The head
+          // (idx) and .card-top-main share a .card-top-side column, so the
+          // whole text block stays anchored to the card's top even when the
+          // art tile is taller; a theme can give the column display: contents
+          // to place the head in its own grid row instead (theme-snes.css).
           var artImg = game.art
             ? '<img class="card-art-img" src="' + ASSET_BASE + game.art + '" alt="" loading="lazy" onerror="this.remove()">'
             : '';
@@ -157,15 +169,18 @@
             ' data-art-src="' + ASSET_BASE + game.art + '"' +
             ' data-art-title="' + escapeAttr(title) + '"' +
             ' data-art-id="' + game.ssGameId + '"' +
+            ' data-art-region="' + escapeAttr(game.artRegion || '') + '"' +
             ' aria-label="View the box art of ' + escapeAttr(title) + ' larger">' + tileInner + zoomSvg + '</button>'
             : '<div class="card-art" aria-hidden="true">' + tileInner + '</div>';
           card.innerHTML =
             '<div class="card-top">' +
             tile +
-            '<div class="card-top-main">' +
+            '<div class="card-top-side">' +
             idx +
+            '<div class="card-top-main">' +
             '<h3 class="card-title">' + title + '</h3>' +
             '<div class="card-meta"><span>' + dev + '</span><span>' + year + '</span></div>' +
+            '</div>' +
             '</div>' +
             '<p class="card-blurb">' + gblurb + '</p>' +
             '</div>';
@@ -196,6 +211,49 @@
     setUpChapters(DATA);
     setUpFilter(globalIdx);
     setUpArtViewer();
+    setUpMetaWrap();
+  }
+
+  // ---------- Wrapped card meta ----------
+
+  // Box-art cards show the meta as one inline line ("Rare · 1995"), but in a
+  // narrow text column the year wraps to a second line. A mid dot leading
+  // that line reads as a bullet, so flag wrapped metas with .is-wrapped and
+  // let base.css drop the dot: the meta stacks plainly ("HAL Laboratory" /
+  // "1997"). Every meta is re-checked on each layout trigger (container
+  // resize, viewport resize, webfont load), so the flag can't go stale.
+  function setUpMetaWrap() {
+    if (!BOXART) return;
+    function checkAll() {
+      document.querySelectorAll('.card-top-main .card-meta').forEach(function (meta) {
+        var spans = meta.children;
+        if (spans.length < 2) return;
+        // Wrapped only when the year's text sits below the developer's LAST
+        // line — not merely below its first, so Wario's Woods keeps its dot
+        // ("Systems · 1995" shares the developer's last line). The year's
+        // last rect covers the split case (dot left on the developer's line,
+        // year on the next). The 2px tolerance absorbs subpixel rounding:
+        // Firefox computes inline rect tops slightly differently than
+        // Chrome/Safari, which otherwise misfires this comparison.
+        var devRects = spans[0].getClientRects();
+        var yearRects = spans[1].getClientRects();
+        if (!devRects.length || !yearRects.length) return;
+        var devLastTop = devRects[devRects.length - 1].top;
+        var wrapped = yearRects[yearRects.length - 1].top > devLastTop + 2;
+        meta.classList.toggle('is-wrapped', wrapped);
+      });
+    }
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(checkAll);
+      var chapters = document.getElementById('chapters');
+      if (chapters) ro.observe(chapters);
+    }
+    window.addEventListener('resize', checkAll);
+    window.addEventListener('load', function () { requestAnimationFrame(checkAll); });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () { requestAnimationFrame(checkAll); });
+    }
+    checkAll();
   }
 
   // ---------- Box-art viewer ----------
@@ -204,8 +262,10 @@
   // natural size (shrunk to fit the screen) in a native <dialog>. Escape,
   // focus trapping, backdrop and close-on-focus-loss come from the dialog
   // element itself; only the tile buttons, the close button and clicks on
-  // the backdrop need wiring here. The caption credits ScreenScraper and
-  // links to the game's entry there, so the viewer doubles as attribution.
+  // the backdrop need wiring here. The caption has two lines: the game title
+  // with the box-art region, then the credit line — ScreenScraper links to
+  // the game's entry there, Copyright to the license section of the How
+  // it's made page — so the viewer doubles as attribution.
   function setUpArtViewer() {
     if (!BOXART) return;
     var chaptersEl = document.getElementById('chapters');
@@ -219,15 +279,16 @@
       '</button>' +
       '<figure class="art-figure">' +
       '<img class="art-img" alt="">' +
-      '<figcaption class="art-caption"><span class="art-caption-title"></span> via ' +
-      '<a href="https://www.screenscraper.fr/gameinfos.php?gameid=" target="_blank" rel="noopener">ScreenScraper.fr</a>. ' +
-      'Box art belongs to its respective owner and is used for identification and commentary only.' +
+      '<figcaption class="art-caption">' +
+      '<span class="art-caption-line"><span class="art-caption-title"></span><span class="art-caption-region"></span></span>' +
+      '<span class="art-caption-line">Via <a href="https://www.screenscraper.fr/gameinfos.php?gameid=" target="_blank" rel="noopener">ScreenScraper.fr</a> · <a href="' + PAGE_BASE + 'how-its-made/#license">Copyright</a></span>' +
       '</figcaption>' +
       '</figure>';
     document.body.appendChild(dialog);
 
     var img = dialog.querySelector('.art-img');
     var titleEl = dialog.querySelector('.art-caption-title');
+    var regionEl = dialog.querySelector('.art-caption-region');
     var link = dialog.querySelector('.art-caption a');
     var closeBtn = dialog.querySelector('.art-close');
 
@@ -240,6 +301,8 @@
       img.src = btn.getAttribute('data-art-src');
       img.alt = title + ' box art';
       titleEl.textContent = title;
+      var region = btn.getAttribute('data-art-region');
+      regionEl.textContent = region ? ' · ' + region.toUpperCase() + ' box art' : '';
       link.href = 'https://www.screenscraper.fr/gameinfos.php?gameid=' + btn.getAttribute('data-art-id');
       dialog.setAttribute('aria-label', title + ' box art');
       // Frame the viewer in the clicked card's chapter colour, like the card.

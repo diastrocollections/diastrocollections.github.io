@@ -10,52 +10,76 @@
         "year": "2000",
         "developer": "Tose",
         "badge": "Dual Mode",
-        "blurb": "Enix’s monster-breeding RPG was known in Japan and non-English-speaking European countries as <cite>Dragon Quest Monsters</cite>. Eidos brought it to Europe in January 2000, which made it the first Dragon Quest game ever released here. It has 215 monsters, and stars Terry and Milly from <cite>Dragon Quest VI</cite> as children."
+        "blurb": "Enix’s monster-breeding RPG was known in Japan and non-English-speaking European countries as <cite>Dragon Quest Monsters</cite>. Eidos brought it to Europe in January 2000, which made it the first Dragon Quest game ever released here. It has 215 monsters, and stars Terry and Milly from <cite>Dragon Quest VI</cite> as children.",
+        "ssGameId": 82138,
+        "art": "img/boxart/gbc/82138.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Pokémon Pinball",
         "year": "2000",
         "developer": "Jupiter / HAL Laboratory",
         "badge": "Dual Mode",
-        "blurb": "This one includes two tables, red and blue, and 151 Pokémon to catch by hitting the right targets. The cartridge has its own rumble motor, powered by a separate AAA battery, which made it a bit top-heavy! Europe got the game in October 2000, more than a year after America."
+        "blurb": "This one includes two tables, red and blue, and 151 Pokémon to catch by hitting the right targets. The cartridge has its own rumble motor, powered by a separate AAA battery, which made it a bit top-heavy! Europe got the game in October 2000, more than a year after America.",
+        "ssGameId": 82598,
+        "art": "img/boxart/gbc/82598.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Pokémon Trading Card Game",
         "year": "2000",
         "developer": "Hudson Soft / Creatures",
         "badge": "Dual Mode",
-        "blurb": "The card game on a cartridge, known in Japan as <cite>Pokémon Card GB</cite>. It has 226 cards, some of which never existed in the real card game. Trading over infrared unlocks extra cards through “Card Pop!”. Europe got it in December 2000, two years after Japan."
+        "blurb": "The card game on a cartridge, known in Japan as <cite>Pokémon Card GB</cite>. It has 226 cards, some of which never existed in the real card game. Trading over infrared unlocks extra cards through “Card Pop!”. Europe got it in December 2000, two years after Japan.",
+        "ssGameId": 82603,
+        "art": "img/boxart/gbc/82603.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Pokémon Gold and Silver",
         "year": "2001",
         "developer": "Game Freak",
         "badge": "Dual Mode",
-        "blurb": "Likely my most played Game Boy Color game! The second generation, with a new region called Johto, a day and night cycle, and breeding. Together they sold over 23 million copies, more than any other Game Boy Color game. Europe got them on 6 April 2001, almost a year and a half after Japan."
+        "blurb": "Likely my most played Game Boy Color game! The second generation, with a new region called Johto, a day and night cycle, and breeding. Together they sold over 23 million copies, more than any other Game Boy Color game. Europe got them on 6 April 2001, almost a year and a half after Japan.",
+        "ssGameId": 82619,
+        "art": "img/boxart/gbc/82619.webp",
+        "artRegion": "us"
       },
       {
         "title": "Pokémon Puzzle Challenge",
         "year": "2001",
         "developer": "Intelligent Systems",
-        "blurb": "Known in Japan as <cite>Pokémon de Panepon</cite>, it’s really just a <cite>Panel de Pon</cite> type game, similar to <cite>Tetris Attack</cite>. Interestingly, the N64 counterpart <cite>Pokémon Puzzle League</cite> is based on the anime, while this GBC game is based on <cite>Gold and Silver</cite>. Europe got it in June 2001."
+        "blurb": "Known in Japan as <cite>Pokémon de Panepon</cite>, it’s really just a <cite>Panel de Pon</cite> type game, similar to <cite>Tetris Attack</cite>. Interestingly, the N64 counterpart <cite>Pokémon Puzzle League</cite> is based on the anime, while this GBC game is based on <cite>Gold and Silver</cite>. Europe got it in June 2001.",
+        "ssGameId": 82600,
+        "art": "img/boxart/gbc/82600.webp",
+        "artRegion": "us"
       },
       {
         "title": "Pokémon Crystal",
         "year": "2001",
         "developer": "Game Freak",
-        "blurb": "The definitive version of <cite>Gold and Silver</cite>, with animated sprites, a Battle Tower and (for the first time) a female playable character option. It was also the first Pokémon game that doesn’t run on the original DMG. The Japanese version could connect to mobile phones, but that feature never came to Europe."
+        "blurb": "The definitive version of <cite>Gold and Silver</cite>, with animated sprites, a Battle Tower and (for the first time) a female playable character option. It was also the first Pokémon game that doesn’t run on the original DMG. The Japanese version could connect to mobile phones, but that feature never came to Europe.",
+        "ssGameId": 82606,
+        "art": "img/boxart/gbc/82606.webp",
+        "artRegion": "us"
       },
       {
         "title": "Hamtaro: Ham-Hams Unite!",
         "year": "2003",
         "developer": "Pax Softnica",
-        "blurb": "Based on the <cite>Hamtaro</cite> anime: Hamtaro gathers his friends by learning “Ham-Chat” words. It was the last Game Boy Color game Nintendo ever published. Europe got it in January 2003. <cite>Eurogamer</cite> and <cite>IGN</cite> said it works for adults as well as children, and I agree!"
+        "blurb": "Based on the <cite>Hamtaro</cite> anime: Hamtaro gathers his friends by learning “Ham-Chat” words. It was the last Game Boy Color game Nintendo ever published. Europe got it in January 2003. <cite>Eurogamer</cite> and <cite>IGN</cite> said it works for adults as well as children, and I agree!",
+        "ssGameId": 36929,
+        "art": "img/boxart/gbc/36929.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Yu-Gi-Oh! Dark Duel Stories",
         "year": "2003",
         "developer": "Konami",
-        "blurb": "A card-battle game based on the <cite>Yu-Gi-Oh!</cite> anime. In Japan it was called <cite>Duel Monsters III</cite>. Europe got it in March 2003, a year after America. The Japanese game called <cite>Dark Duel Stories</cite> was actually a different game that never left Japan."
+        "blurb": "A card-battle game based on the <cite>Yu-Gi-Oh!</cite> anime. In Japan it was called <cite>Duel Monsters III</cite>. Europe got it in March 2003, a year after America. The Japanese game called <cite>Dark Duel Stories</cite> was actually a different game that never left Japan.",
+        "ssGameId": 37241,
+        "art": "img/boxart/gbc/37241.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -70,45 +94,66 @@
         "year": "1998",
         "developer": "Tose",
         "badge": "Dual Mode",
-        "blurb": "Initially released in Japan on the DMG, Europe (and America) got the colour version on 3 December 1998, on the same day as <cite>Tetris DX</cite>. Guess which one sold better? It included six Game & Watch games, each in a classic version and a modern version starring Mario and his friends."
+        "blurb": "Initially released in Japan on the DMG, Europe (and America) got the colour version on 3 December 1998, on the same day as <cite>Tetris DX</cite>. Guess which one sold better? It included six Game & Watch games, each in a classic version and a modern version starring Mario and his friends.",
+        "ssGameId": 36918,
+        "art": "img/boxart/gbc/36918.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Game & Watch Gallery 3",
         "year": "2000",
         "developer": "Tose",
         "badge": "Dual Mode",
-        "blurb": "Five more Game & Watch games in classic and modern versions, plus six classics to unlock, released in Europe in February 2000. In Japan it was <cite>Game Boy Gallery 3</cite>, and in Australia <cite>Game Boy Gallery 4</cite>. Confused yet?"
+        "blurb": "Five more Game & Watch games in classic and modern versions, plus six classics to unlock, released in Europe in February 2000. In Japan it was <cite>Game Boy Gallery 3</cite>, and in Australia <cite>Game Boy Gallery 4</cite>. Confused yet?",
+        "ssGameId": 82196,
+        "art": "img/boxart/gbc/82196.webp",
+        "artRegion": "eu"
       },
       {
         "title": "The Legend of Zelda: Link’s Awakening DX",
         "year": "1999",
         "developer": "Nintendo EAD",
         "badge": "Dual Mode",
-        "blurb": "Nintendo was smart to release a colourized version of the hugely successful 1993 Game Boy adventure, and they added a new \"Colour Dungeon\" full of colour-based puzzles that only opens on the GBC. A photo album lets you print pictures as stickers on the Game Boy Printer."
+        "blurb": "Nintendo was smart to release a colourized version of the hugely successful 1993 Game Boy adventure, and they added a new \"Colour Dungeon\" full of colour-based puzzles that only opens on the GBC. A photo album lets you print pictures as stickers on the Game Boy Printer.",
+        "ssGameId": 82375,
+        "art": "img/boxart/gbc/82375.webp",
+        "artRegion": "eu"
       },
       {
         "title": "The Legend of Zelda: Oracle of Ages",
         "year": "2001",
         "developer": "Flagship",
-        "blurb": "The first mainline Zelda game not developed by Nintendo, but instead Capcom’s Flagship studio. Together with <cite>Oracle of Seasons</cite>, it forms a linked pair. <cite>Oracle of Ages</cite> is about travelling through time and leans towards puzzles. A password from one game carries over into the other, and finishing both unlocks the real ending."
+        "blurb": "The first mainline Zelda game not developed by Nintendo, but instead Capcom’s Flagship studio. Together with <cite>Oracle of Seasons</cite>, it forms a linked pair. <cite>Oracle of Ages</cite> is about travelling through time and leans towards puzzles. A password from one game carries over into the other, and finishing both unlocks the real ending.",
+        "ssGameId": 82377,
+        "art": "img/boxart/gbc/82377.webp",
+        "artRegion": "eu"
       },
       {
         "title": "The Legend of Zelda: Oracle of Seasons",
         "year": "2001",
         "developer": "Flagship",
-        "blurb": "Released in Europe on 4 October 2001, together with <cite>Ages</cite>. Oracle of Seasons is built around changing the seasons (shocker!), and is more focused on combat. The two <cite>Oracle</cite> games combined sold 3.99 million copies worldwide."
+        "blurb": "Released in Europe on 4 October 2001, together with <cite>Ages</cite>. Oracle of Seasons is built around changing the seasons (shocker!), and is more focused on combat. The two <cite>Oracle</cite> games combined sold 3.99 million copies worldwide.",
+        "ssGameId": 82379,
+        "art": "img/boxart/gbc/82379.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Super Mario Bros. Deluxe",
         "year": "1999",
         "developer": "Nintendo R&D2",
-        "blurb": "The 1985 NES game on a handheld, with new challenge and race modes. It also hides <cite>The Lost Levels</cite> as an unlockable extra. Some levels were even made slightly easier. Although with quite a bit of screen crunch, it was a very faithful port of the originals. It stayed in the sales charts for two years. Europe got it in June 1999."
+        "blurb": "The 1985 NES game on a handheld, with new challenge and race modes. It also hides <cite>The Lost Levels</cite> as an unlockable extra. Some levels were even made slightly easier. Although with quite a bit of screen crunch, it was a very faithful port of the originals. It stayed in the sales charts for two years. Europe got it in June 1999.",
+        "ssGameId": 37204,
+        "art": "img/boxart/gbc/37204.webp",
+        "artRegion": "us"
       },
       {
         "title": "Wario Land 3",
         "year": "2000",
         "developer": "Nintendo R&D1",
-        "blurb": "Wario is trapped inside a music box and cannot die: enemies only change his shape or his abilities. Day and night change the levels, and there are 100 treasures to find. Not without a guide, though! Europe got it on 13 April 2000, more than six weeks before America."
+        "blurb": "Wario is trapped inside a music box and cannot die: enemies only change his shape or his abilities. Day and night change the levels, and there are 100 treasures to find. Not without a guide, though! Europe got it on 13 April 2000, more than six weeks before America.",
+        "ssGameId": 37229,
+        "art": "img/boxart/gbc/37229.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -123,51 +168,75 @@
         "year": "1999",
         "developer": "Rare",
         "badge": "Dual Mode",
-        "blurb": "Conker the Squirrel’s first game, two years before the N64 game made him famous. He searches for his stolen birthday presents and his kidnapped girlfriend, Berri. The cartridge also runs on the original Game Boy and the Super Game Boy. Europe got it in July 1999."
+        "blurb": "Conker the Squirrel’s first game, two years before the N64 game made him famous. He searches for his stolen birthday presents and his kidnapped girlfriend, Berri. The cartridge also runs on the original Game Boy and the Super Game Boy. Europe got it in July 1999.",
+        "ssGameId": 36888,
+        "art": "img/boxart/gbc/36888.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Pocket Bomberman",
         "year": "1999",
         "developer": "Hudson Soft",
         "badge": "Dual Mode",
-        "blurb": "A Bomberman platformer instead of a maze game, with a Jump Mode where Bomberman bounces through the levels. It first came out in Japan in 1997 as a monochrome Game Boy game. The colour version reached Europe in 1999."
+        "blurb": "A Bomberman platformer instead of a maze game, with a Jump Mode where Bomberman bounces through the levels. It first came out in Japan in 1997 as a monochrome Game Boy game. The colour version reached Europe in 1999.",
+        "ssGameId": 37156,
+        "art": "img/boxart/gbc/37156.webp",
+        "artRegion": "us"
       },
       {
         "title": "Donkey Kong Country",
         "year": "2000",
         "developer": "Rare",
-        "blurb": "Rare’s SNES game on the Game Boy Color. Rare built it alongside the GBC <cite>Perfect Dark</cite>, and reused graphics and sound from the <cite>Donkey Kong Land</cite> games. Europe got it on 16 November 2000, before America and Japan."
+        "blurb": "Rare’s SNES game on the Game Boy Color. Rare built it alongside the GBC <cite>Perfect Dark</cite>, and reused graphics and sound from the <cite>Donkey Kong Land</cite> games. Europe got it on 16 November 2000, before America and Japan.",
+        "ssGameId": 36905,
+        "art": "img/boxart/gbc/36905.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Rayman",
         "year": "2000",
         "developer": "Digital Eclipse",
-        "blurb": "Ubi Soft’s limbless hero on the Game Boy Color, converted by Digital Eclipse. It uses the “Ubi Key”: Ubi Soft games could unlock bonuses in each other over the infrared port. Europe got it in July 2000."
+        "blurb": "Ubi Soft’s limbless hero on the Game Boy Color, converted by Digital Eclipse. It uses the “Ubi Key”: Ubi Soft games could unlock bonuses in each other over the infrared port. Europe got it in July 2000.",
+        "ssGameId": 36986,
+        "art": "img/boxart/gbc/36986.webp",
+        "artRegion": "us"
       },
       {
         "title": "Rayman 2 Forever",
         "year": "2001",
         "developer": "Ubi Soft Milan",
-        "blurb": "Europe’s title for the handheld <cite>Rayman 2</cite>. America called it <cite>Rayman 2: The Great Escape</cite>, like the console game. It was made by Ubi Soft’s studio in Milan, and Europe got it on 14 December 2001, a few weeks before America."
+        "blurb": "Europe’s title for the handheld <cite>Rayman 2</cite>. America called it <cite>Rayman 2: The Great Escape</cite>, like the console game. It was made by Ubi Soft’s studio in Milan, and Europe got it on 14 December 2001, a few weeks before America.",
+        "ssGameId": 82676,
+        "art": "img/boxart/gbc/82676.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Croc 2",
         "year": "2001",
         "developer": "Natsume",
-        "blurb": "A 2D version of the 3D <cite>Croc 2</cite> from British studio Argonaut, rebuilt for the handheld by Natsume. Europe got it in February 2001, about a week after America."
+        "blurb": "A 2D version of the 3D <cite>Croc 2</cite> from British studio Argonaut, rebuilt for the handheld by Natsume. Europe got it in February 2001, about a week after America.",
+        "ssGameId": 37048,
+        "art": "img/boxart/gbc/37048.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Mega Man Xtreme",
         "year": "2001",
         "developer": "Capcom",
         "badge": "Dual Mode",
-        "blurb": "A handheld spin-off of the SNES <cite>Mega Man X</cite> series, known in Japan as <cite>Rockman X: Cyber Mission</cite>. Europe got it in August 2001."
+        "blurb": "A handheld spin-off of the SNES <cite>Mega Man X</cite> series, known in Japan as <cite>Rockman X: Cyber Mission</cite>. Europe got it in August 2001.",
+        "ssGameId": 37128,
+        "art": "img/boxart/gbc/37128.webp",
+        "artRegion": "us"
       },
       {
         "title": "Mega Man Xtreme 2",
         "year": "2002",
         "developer": "Capcom",
-        "blurb": "The sequel, known in Japan as <cite>Rockman X: Soul Eraser</cite>, set between <cite>Mega Man X3</cite> and <cite>X4</cite>. It sold 88,564 copies in Japan in 2001. Europe got it in February 2002."
+        "blurb": "The sequel, known in Japan as <cite>Rockman X: Soul Eraser</cite>, set between <cite>Mega Man X3</cite> and <cite>X4</cite>. It sold 88,564 copies in Japan in 2001. Europe got it in February 2002.",
+        "ssGameId": 37129,
+        "art": "img/boxart/gbc/37129.webp",
+        "artRegion": "us"
       }
     ]
   },
@@ -181,49 +250,73 @@
         "title": "Duke Nukem",
         "year": "1999",
         "developer": "Torus Games",
-        "blurb": "A port of the 1993 PC game <cite>Duke Nukem II</cite>, with Duke fighting the Rigelatins across side-scrolling levels. Neo LA from the PC version became Nerola City. Europe got it in September 1999, at the same time as America."
+        "blurb": "A port of the 1993 PC game <cite>Duke Nukem II</cite>, with Duke fighting the Rigelatins across side-scrolling levels. Neo LA from the PC version became Nerola City. Europe got it in September 1999, at the same time as America.",
+        "ssGameId": 36909,
+        "art": "img/boxart/gbc/36909.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Street Fighter Alpha: Warriors’ Dreams",
         "year": "1999",
         "developer": "Crawfish Interactive",
-        "blurb": "British studio Crawfish converted Capcom’s arcade fighter, without a link-cable mode. Europe got it on 17 December 1999, three months before America. Even the Japanese release used the Western name <cite>Alpha</cite> instead of <cite>Zero</cite>."
+        "blurb": "British studio Crawfish converted Capcom’s arcade fighter, without a link-cable mode. Europe got it on 17 December 1999, three months before America. Even the Japanese release used the Western name <cite>Alpha</cite> instead of <cite>Zero</cite>.",
+        "ssGameId": 37202,
+        "art": "img/boxart/gbc/37202.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Metal Gear Solid",
         "year": "2000",
         "developer": "Konami Computer Entertainment Japan",
-        "blurb": "Known in Japan as <cite>Metal Gear: Ghost Babel</cite>. It is not a port of the PlayStation game, but a new story built for the handheld. Konami’s European branch asked for a Game Boy Color <cite>Metal Gear Solid</cite>, and with 95.61% it is the best-rated Game Boy Color game on GameRankings. Europe got it on 1 May 2000."
+        "blurb": "Known in Japan as <cite>Metal Gear: Ghost Babel</cite>. It is not a port of the PlayStation game, but a new story built for the handheld. Konami’s European branch asked for a Game Boy Color <cite>Metal Gear Solid</cite>, and with 95.61% it is the best-rated Game Boy Color game on GameRankings. Europe got it on 1 May 2000.",
+        "ssGameId": 36958,
+        "art": "img/boxart/gbc/36958.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Perfect Dark",
         "year": "2000",
         "developer": "Rare",
-        "blurb": "A prequel to the N64 game: Joanna Dark finishes her training at the Carrington Institute and uncovers dataDyne’s plans. Europe got it in September 2000, a few days after America."
+        "blurb": "A prequel to the N64 game: Joanna Dark finishes her training at the Carrington Institute and uncovers dataDyne’s plans. Europe got it in September 2000, a few days after America.",
+        "ssGameId": 36972,
+        "art": "img/boxart/gbc/36972.webp",
+        "artRegion": "us"
       },
       {
         "title": "Tomb Raider",
         "year": "2000",
         "developer": "Core Design",
-        "blurb": "Lara Croft’s first handheld game, made by British studio Core Design. It began as a prototype for a science-fiction project called “Salvage”, and is also known as <cite>Tomb Raider: The Nightmare Stone</cite>. Europe got it in June 2000."
+        "blurb": "Lara Croft’s first handheld game, made by British studio Core Design. It began as a prototype for a science-fiction project called “Salvage”, and is also known as <cite>Tomb Raider: The Nightmare Stone</cite>. Europe got it in June 2000.",
+        "ssGameId": 37214,
+        "art": "img/boxart/gbc/37214.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Alone in the Dark: The New Nightmare",
         "year": "2001",
         "developer": "Pocket Studios",
-        "blurb": "A handheld version of Infogrames’ survival-horror game, made separately by British studio Pocket Studios. Europe got it on 18 May 2001, a month before America. <cite>GamesMaster</cite> gave it 90%."
+        "blurb": "A handheld version of Infogrames’ survival-horror game, made separately by British studio Pocket Studios. Europe got it on 18 May 2001, a month before America. <cite>GamesMaster</cite> gave it 90%.",
+        "ssGameId": 37031,
+        "art": "img/boxart/gbc/37031.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Resident Evil Gaiden",
         "year": "2001",
         "developer": "M4",
-        "blurb": "Virgin Interactive, Capcom’s European publisher, asked British studio M4 to make it. You explore from above, and fights switch to a first-person view. Europe got it on 14 December 2001, months before Japan and America."
+        "blurb": "Virgin Interactive, Capcom’s European publisher, asked British studio M4 to make it. You explore from above, and fights switch to a first-person view. Europe got it on 14 December 2001, months before Japan and America.",
+        "ssGameId": 37172,
+        "art": "img/boxart/gbc/37172.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Return of the Ninja",
         "year": "2001",
         "developer": "Act Japan",
-        "blurb": "A stealth platformer, and a spiritual successor to Natsume’s <cite>Shadow of the Ninja</cite> on the NES. Europe got it on 30 March 2001, two months before America."
+        "blurb": "A stealth platformer, and a spiritual successor to Natsume’s <cite>Shadow of the Ninja</cite> on the NES. Europe got it on 30 March 2001, two months before America.",
+        "ssGameId": 37173,
+        "art": "img/boxart/gbc/37173.webp",
+        "artRegion": "us"
       }
     ]
   },
@@ -238,60 +331,87 @@
         "year": "1999",
         "developer": "Hudson Soft",
         "badge": "Dual Mode",
-        "blurb": "An action RPG in which Bomberman fights monsters and the bosses of each area. It was the last Bomberman game by composer Jun Chikuma. Europe got it in May 1999, half a year before America."
+        "blurb": "An action RPG in which Bomberman fights monsters and the bosses of each area. It was the last Bomberman game by composer Jun Chikuma. Europe got it in May 1999, half a year before America.",
+        "ssGameId": 37043,
+        "art": "img/boxart/gbc/37043.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Harvest Moon GB",
         "year": "1999",
         "developer": "Victor Interactive Software",
         "badge": "Dual Mode",
-        "blurb": "The first handheld Harvest Moon, released in Europe as <cite>Harvest Moon GB</cite> and in America as <cite>Harvest Moon GBC</cite>. Nintendo published it in Europe in November 1999."
+        "blurb": "The first handheld Harvest Moon, released in Europe as <cite>Harvest Moon GB</cite> and in America as <cite>Harvest Moon GBC</cite>. Nintendo published it in Europe in November 1999.",
+        "ssGameId": 37088,
+        "art": "img/boxart/gbc/37088.webp",
+        "artRegion": "us"
       },
       {
         "title": "Harvest Moon 2 GBC",
         "year": "2001",
         "developer": "Victor Interactive Software",
         "badge": "Dual Mode",
-        "blurb": "Known in Japan as <cite>Bokujō Monogatari GB2</cite>. The goal is to save the farm before the land is turned into an amusement park, and you can play as a boy or a girl. Europe got it in March 2001."
+        "blurb": "Known in Japan as <cite>Bokujō Monogatari GB2</cite>. The goal is to save the farm before the land is turned into an amusement park, and you can play as a boy or a girl. Europe got it in March 2001.",
+        "ssGameId": 82256,
+        "art": "img/boxart/gbc/82256.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Azure Dreams",
         "year": "2000",
         "developer": "Konami Computer Entertainment Nagoya",
         "badge": "Dual Mode",
-        "blurb": "A dungeon crawler about climbing the Monster Tower with monsters you hatch yourself. Compared with the PlayStation original, it has more than twice as many monsters and an extra 100-floor dungeon, but no town building or dating. Europe got it in 2000."
+        "blurb": "A dungeon crawler about climbing the Monster Tower with monsters you hatch yourself. Compared with the PlayStation original, it has more than twice as many monsters and an extra 100-floor dungeon, but no town building or dating. Europe got it in 2000.",
+        "ssGameId": 36861,
+        "art": "img/boxart/gbc/36861.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Legend of the River King GB",
         "year": "2000",
         "developer": "TOSE",
         "badge": "Dual Mode",
-        "blurb": "A fishing RPG: a boy catches fish to find the Guardian Fish that can cure his sick sister. It was the first <cite>Kawa no Nushi Tsuri</cite> game released in the West, and Europe’s title added “GB”. Europe got it in December 2000, more than a year after America."
+        "blurb": "A fishing RPG: a boy catches fish to find the Guardian Fish that can cure his sick sister. It was the first <cite>Kawa no Nushi Tsuri</cite> game released in the West, and Europe’s title added “GB”. Europe got it in December 2000, more than a year after America.",
+        "ssGameId": 37106,
+        "art": "img/boxart/gbc/37106.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Legend of the River King 2",
         "year": "2001",
         "developer": "Victor Interactive Software",
         "badge": "Dual Mode",
-        "blurb": "Known in Japan as <cite>Kawa no Nushi Tsuri 4</cite>. Europe got it on 30 March 2001, a few weeks before America."
+        "blurb": "Known in Japan as <cite>Kawa no Nushi Tsuri 4</cite>. Europe got it on 30 March 2001, a few weeks before America.",
+        "ssGameId": 37105,
+        "art": "img/boxart/gbc/37105.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Harry Potter and the Philosopher’s Stone",
         "year": "2001",
         "developer": "Griptonite Games",
-        "blurb": "A turn-based RPG, instead of the action game on other systems. Europe got it on 16 November 2001 under the book’s original British title, a day after America got <cite>Sorcerer’s Stone</cite>."
+        "blurb": "A turn-based RPG, instead of the action game on other systems. Europe got it on 16 November 2001 under the book’s original British title, a day after America got <cite>Sorcerer’s Stone</cite>.",
+        "ssGameId": 37087,
+        "art": "img/boxart/gbc/37087.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Harry Potter and the Chamber of Secrets",
         "year": "2002",
         "developer": "Griptonite Games",
-        "blurb": "Griptonite’s second Harry Potter RPG, again turn-based and again different from the console versions. Europe got it on 15 November 2002."
+        "blurb": "Griptonite’s second Harry Potter RPG, again turn-based and again different from the console versions. Europe got it on 15 November 2002.",
+        "ssGameId": 36931,
+        "art": "img/boxart/gbc/36931.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Lufia: The Legend Returns",
         "year": "2001",
         "developer": "Neverland",
-        "blurb": "The first handheld <cite>Lufia</cite>, with randomly generated dungeons. Ubi Soft published it in Europe in October 2001."
+        "blurb": "The first handheld <cite>Lufia</cite>, with randomly generated dungeons. Ubi Soft published it in Europe in October 2001.",
+        "ssGameId": 37118,
+        "art": "img/boxart/gbc/37118.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -306,45 +426,66 @@
         "year": "1998",
         "developer": "Nintendo",
         "badge": "Dual Mode",
-        "blurb": "<cite>Tetris</cite> in colour, with save files, new modes and a two-player mode over the link cable. Europe got it on 3 December 1998, as one of the first Game Boy Color games released here."
+        "blurb": "<cite>Tetris</cite> in colour, with save files, new modes and a two-player mode over the link cable. Europe got it on 3 December 1998, as one of the first Game Boy Color games released here.",
+        "ssGameId": 37208,
+        "art": "img/boxart/gbc/37208.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Hexcite: The Shapes of Victory",
         "year": "1999",
         "developer": "Gu Inc. / Landwarf",
         "badge": "Dual Mode",
-        "blurb": "A puzzle game about placing shapes on a hexagonal board. It was a launch game for the Game Boy Color in Japan, and Landwarf reworked it for the West. Europe got it in January 1999."
+        "blurb": "A puzzle game about placing shapes on a hexagonal board. It was a launch game for the Game Boy Color in Japan, and Landwarf reworked it for the West. Europe got it in January 1999.",
+        "ssGameId": 36934,
+        "art": "img/boxart/gbc/36934.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Bust-A-Move Millennium",
         "year": "2000",
         "developer": "Dreams",
-        "blurb": "Known in Japan as <cite>Puzzle Bobble Millennium</cite>: aim, fire and pop bubbles of the same colour. Europe got it in November 2000."
+        "blurb": "Known in Japan as <cite>Puzzle Bobble Millennium</cite>: aim, fire and pop bubbles of the same colour. Europe got it in November 2000.",
+        "ssGameId": 37045,
+        "art": "img/boxart/gbc/37045.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Mr. Driller",
         "year": "2000",
         "developer": "Namco",
-        "blurb": "Namco’s arcade puzzle game: drill down through coloured blocks before your air runs out. Europe and America got it on the same day, 2 August 2000."
+        "blurb": "Namco’s arcade puzzle game: drill down through coloured blocks before your air runs out. Europe and America got it on the same day, 2 August 2000.",
+        "ssGameId": 36967,
+        "art": "img/boxart/gbc/36967.webp",
+        "artRegion": "us"
       },
       {
         "title": "Puchi Carat",
         "year": "2000",
         "developer": "ITL",
         "badge": "Dual Mode",
-        "blurb": "A puzzle game based on Taito’s 1997 arcade original. Europe got it in December 2000, but America never did."
+        "blurb": "A puzzle game based on Taito’s 1997 arcade original. Europe got it in December 2000, but America never did.",
+        "ssGameId": 82652,
+        "art": "img/boxart/gbc/82652.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Wetrix GB",
         "year": "2000",
         "developer": "Zed Two",
-        "blurb": "A water puzzle game by British studio Zed Two, run by brothers Ste and John Pickford. You raise the landscape with falling pieces to hold water. Japan got it first, and Europe followed in September 2000."
+        "blurb": "A water puzzle game by British studio Zed Two, run by brothers Ste and John Pickford. You raise the landscape with falling pieces to hold water. Japan got it first, and Europe followed in September 2000.",
+        "ssGameId": 82937,
+        "art": "img/boxart/gbc/82937.webp",
+        "artRegion": "us"
       },
       {
         "title": "Denki Blocks!",
         "year": "2001",
         "developer": "Denki",
-        "blurb": "A puzzle game by Scottish studio Denki: slide coloured blocks around a grid to join them. <cite>Edge</cite> said it felt as if it was made in Kyoto rather than Aberdeen. Rage published it in September 2001."
+        "blurb": "A puzzle game by Scottish studio Denki: slide coloured blocks around a grid to join them. <cite>Edge</cite> said it felt as if it was made in Kyoto rather than Aberdeen. Rage published it in September 2001.",
+        "ssGameId": 37052,
+        "art": "img/boxart/gbc/37052.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -359,74 +500,110 @@
         "year": "1999",
         "developer": "Konami",
         "badge": "Dual Mode",
-        "blurb": "Konami’s button-mashing athletics game, known in Japan as <cite>Hyper Olympic Track & Field GB</cite>. Europe got it in November 1999, two months before America."
+        "blurb": "Konami’s button-mashing athletics game, known in Japan as <cite>Hyper Olympic Track & Field GB</cite>. Europe got it in November 1999, two months before America.",
+        "ssGameId": 82292,
+        "art": "img/boxart/gbc/82292.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Mario Golf",
         "year": "1999",
         "developer": "Camelot Software Planning",
-        "blurb": "Camelot’s handheld companion to the N64 <cite>Mario Golf</cite>. Europe got it in the autumn of 1999."
+        "blurb": "Camelot’s handheld companion to the N64 <cite>Mario Golf</cite>. Europe got it in the autumn of 1999.",
+        "ssGameId": 37123,
+        "art": "img/boxart/gbc/37123.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Mickey’s Racing Adventure",
         "year": "1999",
         "developer": "Rare",
-        "blurb": "A kart racer by Rare, starring Mickey Mouse and friends. Over infrared, it unlocks a secret track in <cite>Mickey’s Speedway USA</cite>. Europe got it in late 1999, days after America."
+        "blurb": "A kart racer by Rare, starring Mickey Mouse and friends. Over infrared, it unlocks a secret track in <cite>Mickey’s Speedway USA</cite>. Europe got it in late 1999, days after America.",
+        "ssGameId": 37131,
+        "art": "img/boxart/gbc/37131.webp",
+        "artRegion": "eu"
       },
       {
         "title": "V-Rally: Championship Edition",
         "year": "1999",
         "developer": "Bit Managers",
-        "blurb": "Europe’s title for <cite>V-Rally: Edition ’99</cite>, the handheld version of Infogrames’ rally series from Lyon. It was converted by Bit Managers in Barcelona. Europe and America got it in June 1999."
+        "blurb": "Europe’s title for <cite>V-Rally: Edition ’99</cite>, the handheld version of Infogrames’ rally series from Lyon. It was converted by Bit Managers in Barcelona. Europe and America got it in June 1999.",
+        "ssGameId": 37225,
+        "art": "img/boxart/gbc/37225.webp",
+        "artRegion": "eu"
       },
       {
         "title": "4x4 World Trophy",
         "year": "2000",
         "developer": "Xantera",
         "badge": "Dual Mode",
-        "blurb": "Europe’s title for <cite>Test Drive Off-Road 3</cite>. The cartridge has a built-in rumble feature. Europe got it in April 2000, five months after America."
+        "blurb": "Europe’s title for <cite>Test Drive Off-Road 3</cite>. The cartridge has a built-in rumble feature. Europe got it in April 2000, five months after America.",
+        "ssGameId": 82832,
+        "art": "img/boxart/gbc/82832.webp",
+        "artRegion": "eu"
       },
       {
         "title": "International Superstar Soccer 2000",
         "year": "2000",
         "developer": "Konami",
-        "blurb": "Konami’s football game, known in Japan as <cite>World Soccer GB 2000</cite>. Europe got it in September 2000, months before America."
+        "blurb": "Konami’s football game, known in Japan as <cite>World Soccer GB 2000</cite>. Europe got it in September 2000, months before America.",
+        "ssGameId": 37095,
+        "art": "img/boxart/gbc/37095.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Micro Machines 1 and 2: Twin Turbo",
         "year": "2000",
         "developer": "Virtucraft",
-        "blurb": "Codemasters’ top-down racers, both on one cartridge, converted by British studio Virtucraft. Europe and America got it in 2000."
+        "blurb": "Codemasters’ top-down racers, both on one cartridge, converted by British studio Virtucraft. Europe and America got it in 2000.",
+        "ssGameId": 36960,
+        "art": "img/boxart/gbc/36960.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Supercross Freestyle",
         "year": "2000",
         "developer": "Velez & Dubail",
-        "blurb": "A motocross game by French duo Fernando Velez and Guillaume Dubail, with racing, freestyle tricks and an arcade mode. It was only released in Europe. <cite>CVG</cite> put it “on the podium” for best Game Boy racer ever."
+        "blurb": "A motocross game by French duo Fernando Velez and Guillaume Dubail, with racing, freestyle tricks and an arcade mode. It was only released in Europe. <cite>CVG</cite> put it “on the podium” for best Game Boy racer ever.",
+        "ssGameId": 37203,
+        "art": "img/boxart/gbc/37203.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Xtreme Wheels",
         "year": "2000",
         "developer": "Spike",
-        "blurb": "A BMX racer that reviewers compared to <cite>Excitebike</cite>. Europe got it in November 2000, five months before America."
+        "blurb": "A BMX racer that reviewers compared to <cite>Excitebike</cite>. Europe got it in November 2000, five months before America.",
+        "ssGameId": 82964,
+        "art": "img/boxart/gbc/82964.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Colin McRae Rally",
         "year": "2001",
         "developer": "Spellbound Entertainment",
-        "blurb": "The first handheld <cite>Colin McRae Rally</cite>, released only in Europe, in 2001."
+        "blurb": "The first handheld <cite>Colin McRae Rally</cite>, released only in Europe, in 2001.",
+        "ssGameId": 82054,
+        "art": "img/boxart/gbc/82054.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Mario Tennis",
         "year": "2001",
         "developer": "Camelot Software Planning",
-        "blurb": "Camelot’s companion to the N64 game, with a story mode called Mario Tour. Europe got it on 1 February 2001."
+        "blurb": "Camelot’s companion to the N64 game, with a story mode called Mario Tour. Europe got it on 1 February 2001.",
+        "ssGameId": 36954,
+        "art": "img/boxart/gbc/36954.webp",
+        "artRegion": "us"
       },
       {
         "title": "TOCA Touring Car Championship",
         "year": "2001",
         "developer": "Spellbound Entertainment",
-        "blurb": "Codemasters’ touring-car series on the Game Boy Color, made by Spellbound. Europe got it in November 2001."
+        "blurb": "Codemasters’ touring-car series on the Game Boy Color, made by Spellbound. Europe got it in November 2001.",
+        "ssGameId": 82878,
+        "art": "img/boxart/gbc/82878.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -440,55 +617,82 @@
         "title": "Tarzan",
         "year": "1999",
         "developer": "Digital Eclipse",
-        "blurb": "The Game Boy Color version of Disney’s <cite>Tarzan</cite>, made by Digital Eclipse, a studio best known for faithful ports such as <cite>Joust</cite> and <cite>Paperboy</cite>. Europe and America got it in June 1999."
+        "blurb": "The Game Boy Color version of Disney’s <cite>Tarzan</cite>, made by Digital Eclipse, a studio best known for faithful ports such as <cite>Joust</cite> and <cite>Paperboy</cite>. Europe and America got it in June 1999.",
+        "ssGameId": 82824,
+        "art": "img/boxart/gbc/82824.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Austin Powers: Oh, Behave! and Welcome to My Underground Lair!",
         "year": "2000",
         "developer": "Tarantula Studios",
-        "blurb": "Two cartridges, one for Austin Powers and one for Dr. Evil, that can connect to each other. Rockstar Games published them, and Europe got both on 3 November 2000. Two more games were planned but never released."
+        "blurb": "Two cartridges, one for Austin Powers and one for Dr. Evil, that can connect to each other. Rockstar Games published them, and Europe got both on 3 November 2000. Two more games were planned but never released.",
+        "ssGameId": 36860,
+        "art": "img/boxart/gbc/36860.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Chicken Run",
         "year": "2000",
         "developer": "Blitz Games",
-        "blurb": "Based on Aardman’s British film. On the Game Boy Color it is an isometric puzzle game: Ginger lures the other chickens to the exit with corn. Europe got it in November 2000."
+        "blurb": "Based on Aardman’s British film. On the Game Boy Color it is an isometric puzzle game: Ginger lures the other chickens to the exit with corn. Europe got it in November 2000.",
+        "ssGameId": 36885,
+        "art": "img/boxart/gbc/36885.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Robot Wars: Metal Mayhem",
         "year": "2000",
         "developer": "Tiertex Design Studios",
-        "blurb": "The first game based on the British TV show <cite>Robot Wars</cite>, released only on the Game Boy Color. It is based on the third series, with champion Chaos 2. BBC Multimedia published it on 7 December 2000."
+        "blurb": "The first game based on the British TV show <cite>Robot Wars</cite>, released only on the Game Boy Color. It is based on the third series, with champion Chaos 2. BBC Multimedia published it on 7 December 2000.",
+        "ssGameId": 82701,
+        "art": "img/boxart/gbc/82701.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Spider-Man",
         "year": "2000",
         "developer": "Vicarious Visions",
-        "blurb": "A Game Boy Color original by Vicarious Visions. It got a sequel that was only released on the Game Boy Color, <cite>Spider-Man 2: The Sinister Six</cite>. Europe got it in September 2000."
+        "blurb": "A Game Boy Color original by Vicarious Visions. It got a sequel that was only released on the Game Boy Color, <cite>Spider-Man 2: The Sinister Six</cite>. Europe got it in September 2000.",
+        "ssGameId": 37001,
+        "art": "img/boxart/gbc/37001.webp",
+        "artRegion": "us"
       },
       {
         "title": "Thunderbirds",
         "year": "2000",
         "developer": "Pukka Games",
-        "blurb": "SCi bought the <cite>Thunderbirds</cite> licence when BBC Two brought back the 1965 series in 2000. <cite>Total Game Boy</cite> called it “a ripping adventure”. It came out in Europe only, in December 2000."
+        "blurb": "SCi bought the <cite>Thunderbirds</cite> licence when BBC Two brought back the 1965 series in 2000. <cite>Total Game Boy</cite> called it “a ripping adventure”. It came out in Europe only, in December 2000.",
+        "ssGameId": 37007,
+        "art": "img/boxart/gbc/37007.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Action Man: Search for Base X",
         "year": "2001",
         "developer": "Natsume",
-        "blurb": "Based on the <cite>Action Man</cite> TV series and toy line. Europe got it in March 2001, a month after America."
+        "blurb": "Based on the <cite>Action Man</cite> TV series and toy line. Europe got it in March 2001, a month after America.",
+        "ssGameId": 36849,
+        "art": "img/boxart/gbc/36849.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Kirikou",
         "year": "2001",
         "developer": "Planet Interactive",
-        "blurb": "Based on Michel Ocelot’s French animated film <cite>Kirikou and the Sorceress</cite>. Wanadoo published it in Europe in November 2001, together with PlayStation and PC versions."
+        "blurb": "Based on Michel Ocelot’s French animated film <cite>Kirikou and the Sorceress</cite>. Wanadoo published it in Europe in November 2001, together with PlayStation and PC versions.",
+        "ssGameId": 82354,
+        "art": "img/boxart/gbc/82354.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Dragon Ball Z: Legendary Super Warriors",
         "year": "2002",
         "developer": "Banpresto",
-        "blurb": "A turn-based card-battle game that covers the anime from the Saiyan Saga to the Buu Saga. Europe got it in 2002."
+        "blurb": "A turn-based card-battle game that covers the anime from the Saiyan Saga to the Buu Saga. Europe got it in 2002.",
+        "ssGameId": 82134,
+        "art": "img/boxart/gbc/82134.webp",
+        "artRegion": "us"
       }
     ]
   },
@@ -502,55 +706,82 @@
         "title": "Lucky Luke",
         "year": "1999",
         "developer": "Infogrames",
-        "blurb": "A colour version of the 1997 Game Boy game, based on the Belgian comic. Europe got it in May 1999, and it was one of the few European comic games that also reached America."
+        "blurb": "A colour version of the 1997 Game Boy game, based on the Belgian comic. Europe got it in May 1999, and it was one of the few European comic games that also reached America.",
+        "ssGameId": 36949,
+        "art": "img/boxart/gbc/36949.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Astérix: Search for Dogmatix",
         "year": "2000",
         "developer": "Rebellion",
-        "blurb": "Asterix and Obelix go looking for their dog, Dogmatix. It was made by British studio Rebellion and published by Infogrames. Europe got it in May 2000, and it never came out in America."
+        "blurb": "Asterix and Obelix go looking for their dog, Dogmatix. It was made by British studio Rebellion and published by Infogrames. Europe got it in May 2000, and it never came out in America.",
+        "ssGameId": 37036,
+        "art": "img/boxart/gbc/37036.webp",
+        "artRegion": "de"
       },
       {
         "title": "Moomin’s Tale",
         "year": "2000",
         "developer": "Pixel",
-        "blurb": "Based on Tove Jansson’s Moomins from Finland. Sunsoft published it in Japan in June 2000, and Europe got it in December 2000."
+        "blurb": "Based on Tove Jansson’s Moomins from Finland. Sunsoft published it in Japan in June 2000, and Europe got it in December 2000.",
+        "ssGameId": 82486,
+        "art": "img/boxart/gbc/82486.webp",
+        "artRegion": "us"
       },
       {
         "title": "Papyrus",
         "year": "2000",
         "developer": "Planet Interactive",
-        "blurb": "Based on Lucien De Gieter’s Belgian comic, which first ran in <cite>Spirou</cite> magazine in 1974. Ubi Soft announced it at ECTS as a Europe-only release, and it came out in February 2000."
+        "blurb": "Based on Lucien De Gieter’s Belgian comic, which first ran in <cite>Spirou</cite> magazine in 1974. Ubi Soft announced it at ECTS as a Europe-only release, and it came out in February 2000.",
+        "ssGameId": 36971,
+        "art": "img/boxart/gbc/36971.webp",
+        "artRegion": "eu"
       },
       {
         "title": "The Smurfs’ Nightmare",
         "year": "2000",
         "developer": "Bit Managers",
-        "blurb": "Gargamel traps the Smurfs in their nightmares, and one Smurf has to rescue the others. It came in English, French, German and Spanish. Pirates later hacked it into a fake Pokémon game called <cite>Monster Go! Go! Go!</cite>. Europe got it in 2000."
+        "blurb": "Gargamel traps the Smurfs in their nightmares, and one Smurf has to rescue the others. It came in English, French, German and Spanish. Pirates later hacked it into a fake Pokémon game called <cite>Monster Go! Go! Go!</cite>. Europe got it in 2000.",
+        "ssGameId": 82866,
+        "art": "img/boxart/gbc/82866.webp",
+        "artRegion": "us"
       },
       {
         "title": "Spirou: The Robot Invasion",
         "year": "2000",
         "developer": "Planet Interactive",
-        "blurb": "Known in French as <cite>Spirou : La Panique mécanique</cite>, and a follow-up to the 1996 Game Boy <cite>Spirou</cite>. German <cite>Total!</cite> gave it 1.75 on a scale where 1 is the best. Europe got it in 2000."
+        "blurb": "Known in French as <cite>Spirou : La Panique mécanique</cite>, and a follow-up to the 1996 Game Boy <cite>Spirou</cite>. German <cite>Total!</cite> gave it 1.75 on a scale where 1 is the best. Europe got it in 2000.",
+        "ssGameId": 82778,
+        "art": "img/boxart/gbc/82778.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Tintin: Le Temple du Soleil",
         "year": "2000",
         "developer": "Bit Managers",
-        "blurb": "A colour version of the 1997 <cite>Prisoners of the Sun</cite> game, based on the albums <cite>The Seven Crystal Balls</cite> and <cite>Prisoners of the Sun</cite>. Bit Managers made it, and it came out in Europe in September 2000."
+        "blurb": "A colour version of the 1997 <cite>Prisoners of the Sun</cite> game, based on the albums <cite>The Seven Crystal Balls</cite> and <cite>Prisoners of the Sun</cite>. Bit Managers made it, and it came out in Europe in September 2000.",
+        "ssGameId": 82871,
+        "art": "img/boxart/gbc/82871.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Titeuf",
         "year": "2001",
         "developer": "Planet Interactive",
-        "blurb": "A party game based on Swiss cartoonist Zep’s schoolboy, known in English as Tootuff. Infogrames released it in France in June 2001."
+        "blurb": "A party game based on Swiss cartoonist Zep’s schoolboy, known in English as Tootuff. Infogrames released it in France in June 2001.",
+        "ssGameId": 82890,
+        "art": "img/boxart/gbc/82890.webp",
+        "artRegion": "fr"
       },
       {
         "title": "Suske en Wiske: De Tijdtemmers",
         "year": "2002",
         "developer": "Witan Entertainment",
-        "blurb": "Willy Vandersteen’s Flemish comic heroes, known in French as <cite>Bob et Bobette</cite>. Dutch studio Witan made it, with graphics by Engine Software and music by Jeroen Tel of Maniacs of Noise. Infogrames Benelux released it in 2002."
+        "blurb": "Willy Vandersteen’s Flemish comic heroes, known in French as <cite>Bob et Bobette</cite>. Dutch studio Witan made it, with graphics by Engine Software and music by Jeroen Tel of Maniacs of Noise. Infogrames Benelux released it in 2002.",
+        "ssGameId": 82009,
+        "art": "img/boxart/gbc/82009.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -565,54 +796,78 @@
         "year": "1999",
         "developer": "Morning Star Multimedia",
         "badge": "Dual Mode",
-        "blurb": "Konami’s 1981 arcade game: get the frogs safely across the road and the river. Majesco published it in America in December 1998, and Europe got it in 1999."
+        "blurb": "Konami’s 1981 arcade game: get the frogs safely across the road and the river. Majesco published it in America in December 1998, and Europe got it in 1999.",
+        "ssGameId": 36917,
+        "art": "img/boxart/gbc/36917.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Pac-Man: Special Colour Edition",
         "year": "1999",
         "developer": "Namco",
         "badge": "Dual Mode",
-        "blurb": "Released for Pac-Man’s 20th anniversary, with <cite>Pac-Attack</cite>, a falling-block puzzle game, on the same cartridge. Acclaim published it in Europe in August 1999, with “Colour” in the title."
+        "blurb": "Released for Pac-Man’s 20th anniversary, with <cite>Pac-Attack</cite>, a falling-block puzzle game, on the same cartridge. Acclaim published it in Europe in August 1999, with “Colour” in the title.",
+        "ssGameId": 37154,
+        "art": "img/boxart/gbc/37154.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Ms. Pac-Man: Special Colour Edition",
         "year": "1999",
         "developer": "Namco",
         "badge": "Dual Mode",
-        "blurb": "The arcade sequel in colour. Acclaim published it in Europe in November 1999."
+        "blurb": "The arcade sequel in colour. Acclaim published it in Europe in November 1999.",
+        "ssGameId": 36968,
+        "art": "img/boxart/gbc/36968.webp",
+        "artRegion": "us"
       },
       {
         "title": "Rampage 2: Universal Tour",
         "year": "1999",
         "developer": "Digital Eclipse",
-        "blurb": "Giant monsters smash their way through cities around the world. Digital Eclipse converted it, and Europe got it in November 1999."
+        "blurb": "Giant monsters smash their way through cities around the world. Digital Eclipse converted it, and Europe got it in November 1999.",
+        "ssGameId": 37169,
+        "art": "img/boxart/gbc/37169.webp",
+        "artRegion": "us"
       },
       {
         "title": "R-Type DX",
         "year": "1999",
         "developer": "Bits Studios",
         "badge": "Dual Mode",
-        "blurb": "Both Game Boy <cite>R-Type</cite> games on one cartridge, in colour, made by British studio Bits. Europe got it on 20 July 1999."
+        "blurb": "Both Game Boy <cite>R-Type</cite> games on one cartridge, in colour, made by British studio Bits. Europe got it on 20 July 1999.",
+        "ssGameId": 36992,
+        "art": "img/boxart/gbc/36992.webp",
+        "artRegion": "us"
       },
       {
         "title": "Space Invaders",
         "year": "1999",
         "developer": "Crawfish Interactive",
         "badge": "Dual Mode",
-        "blurb": "A colour version of Taito’s arcade classic, made by British studio Crawfish and published by Activision. Japan called it <cite>Space Invaders X</cite>. Europe and America got it in October 1999."
+        "blurb": "A colour version of Taito’s arcade classic, made by British studio Crawfish and published by Activision. Japan called it <cite>Space Invaders X</cite>. Europe and America got it in October 1999.",
+        "ssGameId": 36999,
+        "art": "img/boxart/gbc/36999.webp",
+        "artRegion": "us"
       },
       {
         "title": "1942",
         "year": "2001",
         "developer": "Digital Eclipse",
-        "blurb": "Capcom’s 1984 arcade shooter, converted by Digital Eclipse. Europe got it in 2001, months after America."
+        "blurb": "Capcom’s 1984 arcade shooter, converted by Digital Eclipse. Europe got it in 2001, months after America.",
+        "ssGameId": 36847,
+        "art": "img/boxart/gbc/36847.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Ghosts ’n Goblins",
         "year": "2001",
         "developer": "Digital Eclipse",
         "badge": "Dual Mode",
-        "blurb": "Capcom’s arcade classic, based on the NES version, with passwords to skip to later levels. Europe got it in August 2001, a year and a half after America."
+        "blurb": "Capcom’s arcade classic, based on the NES version, with passwords to skip to later levels. Europe got it in August 2001, a year and a half after America.",
+        "ssGameId": 36921,
+        "art": "img/boxart/gbc/36921.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -627,49 +882,73 @@
         "year": "1999",
         "developer": "Tarantula Studios",
         "badge": "Dual Mode",
-        "blurb": "The first <cite>Grand Theft Auto</cite>, from Scottish studio DMA Design, on a handheld. Rockstar released it in Europe on 22 October 1999, a month before America."
+        "blurb": "The first <cite>Grand Theft Auto</cite>, from Scottish studio DMA Design, on a handheld. Rockstar released it in Europe on 22 October 1999, a month before America.",
+        "ssGameId": 37084,
+        "art": "img/boxart/gbc/37084.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Cannon Fodder",
         "year": "2000",
         "developer": "Codemasters",
-        "blurb": "Sensible Software’s war game from the Amiga, converted by Codemasters. Europe got it in November 2000, before America."
+        "blurb": "Sensible Software’s war game from the Amiga, converted by Codemasters. Europe got it in November 2000, before America.",
+        "ssGameId": 36880,
+        "art": "img/boxart/gbc/36880.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Carmageddon",
         "year": "2000",
         "developer": "Aqua Pacific",
-        "blurb": "The controversial British PC game, converted by Aqua Pacific. SCi published it in Europe in April 2000."
+        "blurb": "The controversial British PC game, converted by Aqua Pacific. SCi published it in Europe in April 2000.",
+        "ssGameId": 82040,
+        "art": "img/boxart/gbc/82040.webp",
+        "artRegion": "us"
       },
       {
         "title": "Die Original Moorhuhn Jagd",
         "year": "2000",
         "developer": "Nival Interactive",
-        "blurb": "The German PC shooting game, in which you shoot chickens. Ravensburger Interactive released the Game Boy Color version in 2000."
+        "blurb": "The German PC shooting game, in which you shoot chickens. Ravensburger Interactive released the Game Boy Color version in 2000.",
+        "ssGameId": 82544,
+        "art": "img/boxart/gbc/82544.webp",
+        "artRegion": "de"
       },
       {
         "title": "Worms Armageddon",
         "year": "2000",
         "developer": "Infogrames",
-        "blurb": "Team17’s artillery game, rebuilt for the handheld. Europe got it in 2000."
+        "blurb": "Team17’s artillery game, rebuilt for the handheld. Europe got it in 2000.",
+        "ssGameId": 37235,
+        "art": "img/boxart/gbc/37235.webp",
+        "artRegion": "us"
       },
       {
         "title": "Commander Keen",
         "year": "2001",
         "developer": "David A. Palmer Productions",
-        "blurb": "A new <cite>Commander Keen</cite>, ten years after the MS-DOS episodes. The idea came from John Carmack and id Software, who approached Activision. Europe got it in June 2001."
+        "blurb": "A new <cite>Commander Keen</cite>, ten years after the MS-DOS episodes. The idea came from John Carmack and id Software, who approached Activision. Europe got it in June 2001.",
+        "ssGameId": 36887,
+        "art": "img/boxart/gbc/36887.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Heroes of Might and Magic II",
         "year": "2001",
         "developer": "KnowWonder",
-        "blurb": "A handheld version of the PC strategy game. Europe got it in March 2001."
+        "blurb": "A handheld version of the PC strategy game. Europe got it in March 2001.",
+        "ssGameId": 37089,
+        "art": "img/boxart/gbc/37089.webp",
+        "artRegion": "us"
       },
       {
         "title": "SWIV",
         "year": "2001",
         "developer": "The Conversion Company",
-        "blurb": "The Sales Curve’s vertically scrolling shooter from the Amiga and Atari ST. SCi published the Game Boy Color version in Europe in March 2001."
+        "blurb": "The Sales Curve’s vertically scrolling shooter from the Amiga and Atari ST. SCi published the Game Boy Color version in Europe in March 2001.",
+        "ssGameId": 82813,
+        "art": "img/boxart/gbc/82813.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -684,45 +963,66 @@
         "year": "1999",
         "developer": "Tarantula Studios",
         "badge": "Dual Mode",
-        "blurb": "A 2D version of DMA Design’s N64 game, made by Tarantula Studios. It came out in Europe in July 1999."
+        "blurb": "A 2D version of DMA Design’s N64 game, made by Tarantula Studios. It came out in Europe in July 1999.",
+        "ssGameId": 82774,
+        "art": "img/boxart/gbc/82774.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Stranded Kids",
         "year": "1999",
         "developer": "Konami",
         "badge": "Dual Mode",
-        "blurb": "A survival game on a deserted island, known in America as <cite>Survival Kids</cite>. The series later became <cite>Lost in Blue</cite>. Europe got it in December 1999."
+        "blurb": "A survival game on a deserted island, known in America as <cite>Survival Kids</cite>. The series later became <cite>Lost in Blue</cite>. Europe got it in December 1999.",
+        "ssGameId": 37003,
+        "art": "img/boxart/gbc/37003.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Alfred’s Adventure",
         "year": "2000",
         "developer": "Möbius Entertainment",
-        "blurb": "A remake of the Game Boy <cite>Alfred Chicken</cite>, made by Möbius Entertainment and released only in Europe. SCi published it in 2000."
+        "blurb": "A remake of the Game Boy <cite>Alfred Chicken</cite>, made by Möbius Entertainment and released only in Europe. SCi published it in 2000.",
+        "ssGameId": 46343,
+        "art": "img/boxart/gbc/46343.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Hype: The Time Quest",
         "year": "2000",
         "developer": "Planet Interactive",
-        "blurb": "Based on Playmobil’s knights and castles. Ubi Soft released it in Europe in September 2000, while America waited more than a year."
+        "blurb": "Based on Playmobil’s knights and castles. Ubi Soft released it in Europe in September 2000, while America waited more than a year.",
+        "ssGameId": 37093,
+        "art": "img/boxart/gbc/37093.webp",
+        "artRegion": "eu"
       },
       {
         "title": "John Romero’s Daikatana",
         "year": "2000",
         "developer": "Will",
-        "blurb": "Not a shooter like the PC game, but a top-down action adventure. Kemco cancelled the American release, and Japan only got it as a download. Europe got it on cartridge in September 2000."
+        "blurb": "Not a shooter like the PC game, but a top-down action adventure. Kemco cancelled the American release, and Japan only got it as a download. Europe got it on cartridge in September 2000.",
+        "ssGameId": 82076,
+        "art": "img/boxart/gbc/82076.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Konami GB Collection Vol. 4",
         "year": "2000",
         "developer": "Konami",
         "badge": "Dual Mode",
-        "blurb": "Four older Konami Game Boy games on one cartridge, in colour. Japan had monochrome versions in 1997 and 1998, but the colour versions of all four volumes were only released in Europe. IGN gave it eight out of ten."
+        "blurb": "Four older Konami Game Boy games on one cartridge, in colour. Japan had monochrome versions in 1997 and 1998, but the colour versions of all four volumes were only released in Europe. IGN gave it eight out of ten.",
+        "ssGameId": 37103,
+        "art": "img/boxart/gbc/37103.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Toki Tori",
         "year": "2002",
         "developer": "Two Tribes",
-        "blurb": "A puzzle platformer by Dutch studio Two Tribes, published by Capcom: a chick collects eggs with a limited set of tools. Europe got it in March 2002, half a year after America."
+        "blurb": "A puzzle platformer by Dutch studio Two Tribes, published by Capcom: a chick collects eggs with a limited set of tools. Europe got it in March 2002, half a year after America.",
+        "ssGameId": 37009,
+        "art": "img/boxart/gbc/37009.webp",
+        "artRegion": "us"
       }
     ]
   }

@@ -78,8 +78,8 @@
 
 .chapter { --hue: 198; }
 
-.hero { padding-top: clamp(64px, 10vw, 100px); padding-bottom: clamp(80px, 10vw, 110px); border-bottom: none; }
-.hero .wrap { position: relative; z-index: 2; }
+.hero { border-bottom: none; }
+.hero .wrap { position: relative; z-index: 2; /* clearance for the shallow bottom bar; the hero's padding itself comes from base.css */ margin-bottom: 40px; }
 /* the Wii menu's shallow bottom bar */
 .hero::after {
   content: ""; position: absolute; left: -10%; right: -10%; bottom: -1px; height: 54px; z-index: 1; pointer-events: none;

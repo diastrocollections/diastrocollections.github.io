@@ -2,304 +2,533 @@
   {
     "hue": 265,
     "tag": "Platformer",
-    "title": "Nintendo Platforming Foundations",
-    "blurb": "Nintendo’s own console-defining run, joined by Rare’s technically dazzling Donkey Kong Country trilogy.",
+    "title": "Nintendo Platforming & the Kong Trilogy",
+    "blurb": "The SNES took its sweet time, and arrived in Europe a year and a half after the Sega Mega Drive. Super Mario World was the system seller and backbone of the SNES’s European turnaround, and Donkey Kong Country kept the console alive against the PlayStation, and the late Kirby and Yoshi releases gave it an extended send-off.",
     "games": [
       {
         "title": "Super Mario World",
         "year": "1992",
         "developer": "Nintendo EAD",
-        "blurb": "The SNES pack-in that redefined the platformer with Yoshi, the world map, and secret exits — Europe waited about two years after Japan’s 1990 launch title release."
+        "blurb": "The SNES launch pack-in, which arrived in Europe with the console on 11 April 1992, about a year and a half after Japan. Yoshi, the world map and secret exits set the template for the whole 16-bit era. Gameplay was adjusted for full speed at PAL’s 50Hz, but the intro sequence was not and famously plays slower.",
+        "ssGameId": 2144,
+        "art": "img/boxart/snes/2144.webp",
+        "artRegion": "eu",
+        "badge": "PAL-adjusted"
       },
       {
         "title": "Super Mario World 2: Yoshi’s Island",
         "year": "1995",
         "developer": "Nintendo EAD",
-        "blurb": "A hand-drawn, crayon-and-watercolor art style wrapped around one of the most inventive platformers Nintendo ever built, released the same year worldwide."
+        "blurb": "Featuring Yoshi and a crying Baby Mario on your back! The beautiful crayon art style was a deliberate pushback against the pre-rendered CGI trend that <cite>Donkey Kong Country</cite> started. Europe got it on 6 October 1995, and it was the first Super Mario game localised into European languages.",
+        "ssGameId": 2163,
+        "art": "img/boxart/snes/2163.webp",
+        "artRegion": "eu",
+        "badge": "PAL-adjusted"
       },
       {
         "title": "Super Mario All-Stars",
         "year": "1993",
         "developer": "Nintendo EAD",
-        "blurb": "16-bit remakes of all four NES Mario games in one cartridge, released simultaneously across Japan, North America, and Europe."
+        "blurb": "All four NES Mario games remade in 16-bit on one cartridge. Released on 16 December 1993, it became the UK pack-in, topping the charts there. This was also the first official release of <cite>The Lost Levels</cite> outside of Japan. <cite>All-Stars + Super Mario World</cite> may be even more noteworthy, because it became a pack-in game. That cartridge <strong>was</strong> the SNES library for so many of us!",
+        "ssGameId": 2174,
+        "art": "img/boxart/snes/2174.webp",
+        "artRegion": "eu",
+        "badge": "PAL-optimised"
       },
       {
         "title": "Donkey Kong Country",
         "year": "1994",
         "developer": "Rare",
-        "blurb": "Pre-rendered CGI models pushed the SNES’s graphics further than almost anything else on the system, reviving the Donkey Kong brand from scratch."
+        "blurb": "Rare’s pre-rendered visuals looked unlike anything else on the system, and they completely revived Donkey Kong. It made the SNES look almost next-gen when it released in November 1994, just before the PlayStation launched in Japan.",
+        "ssGameId": 2149,
+        "art": "img/boxart/snes/2149.webp",
+        "artRegion": "eu",
+        "badge": "PAL-optimised"
       },
       {
         "title": "Donkey Kong Country 2: Diddy’s Kong Quest",
         "year": "1995",
         "developer": "Rare",
-        "blurb": "A darker pirate-themed sequel widely considered the series’ peak, released the same year in all three regions."
+        "blurb": "Most gamers agree it’s the best of the trilogy. Diddy and his girlfriend Dixie Kong go on a quest to save DK. An awesome pirate theme, a swaggering soundtrack from David Wise and some of the best level design on the system.",
+        "ssGameId": 2169,
+        "art": "img/boxart/snes/2169.webp",
+        "artRegion": "eu",
+        "badge": "PAL-optimised"
       },
       {
         "title": "Donkey Kong Country 3: Dixie Kong’s Double Trouble!",
         "year": "1996",
         "developer": "Rare",
-        "blurb": "The trilogy’s closer, trading some of the pirate theming for a swampy, inventive final adventure."
-      },
-      {
-        "title": "Kirby Super Star",
-        "year": "1996",
-        "developer": "HAL Laboratory",
-        "blurb": "Eight compact sub-games in one cartridge, including the two-player Helper system that let a friend control a captured enemy ability."
-      },
-      {
-        "title": "Kirby’s Dream Land 3",
-        "year": "1997",
-        "developer": "HAL Laboratory",
-        "blurb": "One of the SNES’s final first-party releases, arriving so late in the console’s life that a European release never materialized."
+        "blurb": "Dixie and Kiddy Kong close out the trilogy. Again beautifully animated, even more so than its predecessor. It even had some light RPG elements, and some very large levels. Releasing roughly three months before the N64 came out in Europe, it was the final big game on the SNES before many gamers moved on.",
+        "ssGameId": 2181,
+        "art": "img/boxart/snes/2181.webp",
+        "artRegion": "eu",
+        "badge": "PAL-optimised"
       },
       {
         "title": "Kirby’s Dream Course",
         "year": "1995",
         "developer": "HAL Laboratory",
-        "blurb": "A golf-meets-pinball hybrid where Kirby himself is the ball, an unusually experimental format for the character."
+        "blurb": "Kirby is the ball in a golf-and-pinball hybrid, one of the character’s strangest formats, though super fun even today! It actually started out as a standalone game called <cite>Special Tee Shot</cite>. HAL changed the characters following the rising popularity of Kirby on the Game Boy.",
+        "ssGameId": 2355,
+        "art": "img/boxart/snes/2355.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Kirby’s Fun Pak",
+        "year": "1997",
+        "developer": "HAL Laboratory",
+        "blurb": "Known as <cite>Kirby Super Star</cite> in North America and <cite>Kirby Super Deluxe</cite> in Japan. Eight sub-games, plus a two-player Helper system that lets a friend drop in as one of Kirby’s enemies. Europe got it on 23 January 1997, months after North America. The idea for two-player co-op (uncommon for side-scrolling platformers at the time) came from Shigeru Miyamoto.",
+        "ssGameId": 2216,
+        "art": "img/boxart/snes/2216.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Wario’s Woods",
+        "year": "1995",
+        "developer": "Nintendo / Intelligent Systems",
+        "blurb": "Wario has taken over the Peaceful Woods, and it’s up to Toad to defeat him. This is a falling-block puzzler; its NES sibling was the last NES game ever released in North America. The SNES version reached Europe in 1995. In Japan, this version of the game only existed as Satellaview broadcasts.",
+        "ssGameId": 2207,
+        "art": "img/boxart/snes/2207.webp",
+        "artRegion": "eu"
       }
     ]
   },
   {
     "hue": 300,
     "tag": "Adventure",
-    "title": "Action-Adventure & Metroidvania",
-    "blurb": "A Link to the Past and Super Metroid anchor a chapter full of Quintet’s atmospheric action-RPGs, one of which never left Japan under its English name until a year after release.",
+    "title": "Zelda, Metroid & Action-Adventure",
+    "blurb": "A Link to the Past and Super Metroid anchor the map-explorers, alongside Quintet’s action-RPG hybrids and one game North America never got.",
     "games": [
+      {
+        "title": "ActRaiser",
+        "year": "1992",
+        "developer": "Quintet",
+        "blurb": "Side-scrolling action alternating with god-game town building, an impossible genre mix that works. It was there in the UK launch window of 1992, published by Enix.",
+        "ssGameId": 2212,
+        "art": "img/boxart/snes/2212.webp",
+        "artRegion": "eu",
+        "badge": "PAL-adjusted"
+      },
+      {
+        "title": "ActRaiser 2",
+        "year": "1994",
+        "developer": "Quintet",
+        "blurb": "Drops the simulation half entirely for harder, longer action stages. Europe got it in 1994.",
+        "ssGameId": 2236,
+        "art": "img/boxart/snes/2236.webp",
+        "artRegion": "eu",
+        "badge": "PAL-adjusted"
+      },
       {
         "title": "The Legend of Zelda: A Link to the Past",
         "year": "1992",
         "developer": "Nintendo EAD",
-        "blurb": "The template for nearly every top-down Zelda that followed, including the Dark World mechanic that doubled the game’s map."
+        "blurb": "The template for nearly every top-down Zelda that followed, Dark World included. Europe: 24 September 1992, five months after North America.",
+        "ssGameId": 2138,
+        "art": "img/boxart/snes/2138.webp",
+        "artRegion": "uk"
+      },
+      {
+        "title": "Prince of Persia",
+        "year": "1993",
+        "developer": "Arsys Software",
+        "blurb": "Konami published the SNES port of the rotoscoped classic, with extra levels and a longer quest. Europe: 22 April 1993.",
+        "ssGameId": 2231,
+        "art": "img/boxart/snes/2231.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "The Firemen",
+        "year": "1994",
+        "developer": "Human Entertainment",
+        "badge": "PAL-only",
+        "blurb": "A co-op firefighting action game about rescuing civilians from a burning skyscraper. It skipped North America entirely; Europe and Japan got it in 1994.",
+        "ssGameId": 2622,
+        "art": "img/boxart/snes/2622.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "The Legend of the Mystical Ninja",
+        "year": "1994",
+        "developer": "Konami",
+        "blurb": "Goemon’s first Western outing, with the heroes renamed Kid Ying and Dr. Yang. Europe waited until 1994, three years after Japan.",
+        "ssGameId": 2312,
+        "art": "img/boxart/snes/2312.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Super Metroid",
         "year": "1994",
         "developer": "Nintendo R&D1",
-        "blurb": "Widely considered the high point of 2D Metroid, released the same year worldwide and still cited as a genre-defining Metroidvania."
-      },
-      {
-        "title": "Illusion of Gaia",
-        "year": "1994",
-        "developer": "Quintet",
-        "blurb": "An atmospheric action-RPG following a boy’s journey around a fictionalized real-world map, released in Japan as Gaia Gensouki the year before."
-      },
-      {
-        "title": "Terranigma",
-        "year": "1996",
-        "developer": "Quintet",
-        "blurb": "Released in Japan as Tenchi Sōzō the year before — this one never received a North American release at all, one of the most requested unlocalized SNES RPGs ever."
-      },
-      {
-        "title": "Secret of Evermore",
-        "year": "1995",
-        "developer": "Square (North America)",
-        "blurb": "An unusual reversal: this action-RPG was developed entirely by Square’s North American studio and never released in Japan at all."
-      },
-      {
-        "title": "ActRaiser",
-        "year": "1991",
-        "developer": "Quintet",
-        "blurb": "A genre hybrid alternating side-scrolling action with light city-building sim sections, released in Europe the same year as North America."
-      },
-      {
-        "title": "Soul Blazer",
-        "year": "1992",
-        "developer": "Quintet",
-        "blurb": "Quintet’s earlier action-RPG about resurrecting a ruined world town by town, with Europe’s release following about a year later."
+        "blurb": "Widely considered the high point of 2D Metroid and one of the greatest games ever made. Europe: 28 July 1994, three months after Japan.",
+        "ssGameId": 2147,
+        "art": "img/boxart/snes/2147.webp",
+        "artRegion": "eu",
+        "badge": "PAL-adjusted"
       },
       {
         "title": "Demon’s Crest",
         "year": "1995",
         "developer": "Capcom",
-        "blurb": "A moody, atmospheric spin-off starring Ghosts ’n Goblins’ gargoyle antihero Firebrand, released in Europe the year after North America."
-      },
-      {
-        "title": "The Legend of the Mystical Ninja",
-        "year": "1991",
-        "developer": "Konami",
-        "blurb": "A Ganbare Goemon spin-off with Goemon and Ebisumaru renamed Kid Ying and Dr. Yang outside Japan, released the same year in all three regions."
+        "blurb": "Firebrand, the gargoyle antihero from <cite>Ghosts ’n Goblins</cite>, in a moody, non-linear action-platformer. Europe: 1 March 1995.",
+        "ssGameId": 2219,
+        "art": "img/boxart/snes/2219.webp",
+        "artRegion": "eu"
       }
     ]
   },
   {
     "hue": 20,
     "tag": "RPG",
-    "title": "Role-Playing Adventures",
-    "blurb": "Square and Enix’s golden age, and the platform where the console RPG genre truly matured — several of these never received any European release at all.",
+    "title": "RPGs Europe Actually Got",
+    "blurb": "The console RPGs Europe really received: a starter-friendly Final Fantasy, Secret of Mana, Quintet’s trilogy and a farming sim that arrived in 1998.",
     "games": [
       {
-        "title": "Chrono Trigger",
-        "year": "1995",
+        "title": "Mystic Quest Legend",
+        "year": "1993",
         "developer": "Square",
-        "blurb": "Widely regarded as one of the best RPGs ever made, pairing time travel with a New Game+ structure years ahead of its time — never released in Europe on SNES."
+        "blurb": "Europe’s name for <cite>Final Fantasy Mystic Quest</cite>, a simpler RPG Square built to ease Western players in. It reached Europe in 1993, a year after North America.",
+        "ssGameId": 2198,
+        "art": "img/boxart/snes/2198.webp",
+        "artRegion": "us"
       },
       {
-        "title": "Final Fantasy VI",
+        "title": "Soul Blazer",
         "year": "1994",
-        "developer": "Square",
-        "blurb": "Released in North America as Final Fantasy III, since only two earlier entries had reached the West at the time — no European SNES release ever happened."
-      },
-      {
-        "title": "Super Mario RPG: Legend of the Seven Stars",
-        "year": "1996",
-        "developer": "Square",
-        "blurb": "Square and Nintendo’s first collaboration, blending Mario’s world with turn-based, timed-hit combat — never released in Europe."
-      },
-      {
-        "title": "EarthBound",
-        "year": "1995",
-        "developer": "Ape Inc. / HAL Laboratory",
-        "blurb": "Released in Japan as Mother 2 a year earlier, with a deliberately mundane, present-day setting that stood out against typical fantasy RPGs — never released in Europe."
+        "developer": "Quintet",
+        "blurb": "An action-RPG about rebuilding a ruined world creature by creature, the first of Quintet’s informal trilogy. Europe waited until 27 January 1994, two years after Japan.",
+        "ssGameId": 2205,
+        "art": "img/boxart/snes/2205.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Secret of Mana",
         "year": "1994",
         "developer": "Square",
-        "blurb": "A real-time action-RPG built around a cooperative three-player mode, released in Europe the year after North America."
+        "blurb": "A real-time action-RPG built around three-player co-op with a multitap. Europe got it on 24 November 1994 and embraced it as one of the SNES’s defining games.",
+        "ssGameId": 2141,
+        "art": "img/boxart/snes/2141.webp",
+        "artRegion": "us",
+        "badge": "PAL-adjusted"
+      },
+      {
+        "title": "Illusion of Time",
+        "year": "1995",
+        "developer": "Quintet",
+        "blurb": "<cite>Illusion of Gaia</cite> under its PAL name, with Nintendo itself publishing it here in 1995. A boy’s journey across a fictionalised real world, from South Africa to Angkor Wat.",
+        "ssGameId": 2137,
+        "art": "img/boxart/snes/2137.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Breath of Fire",
         "year": "1995",
         "developer": "Capcom",
-        "blurb": "Capcom’s own entry into the console RPG genre, released in Europe about a year after its North American debut."
+        "blurb": "Capcom’s first console RPG, with dragon transformations and a hero named after a fish. Europe got it in 1995.",
+        "ssGameId": 2217,
+        "art": "img/boxart/snes/2217.webp",
+        "artRegion": "us"
       },
       {
         "title": "Breath of Fire II",
+        "year": "1996",
+        "developer": "Capcom",
+        "blurb": "The sequel deepened the dragon systems and the town-building. It finally reached Europe in 1996, published by Laguna, two years after Japan and a year after North America.",
+        "ssGameId": 2188,
+        "art": "img/boxart/snes/2188.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Terranigma",
+        "year": "1996",
+        "developer": "Quintet",
+        "badge": "PAL-only",
+        "blurb": "The Quintet trilogy’s closer, and its strangest: you resurrect the world itself. Nintendo published it in Europe on 19 December 1996, and North America never saw it at all.",
+        "ssGameId": 2160,
+        "art": "img/boxart/snes/2160.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Harvest Moon",
+        "year": "1998",
+        "developer": "Amccus",
+        "blurb": "The farming sim that started a genre, with full seasons and a two-and-a-half-year story. It reached Germany, the Netherlands and France on 29 January 1998, one of the SNES’s very last European releases.",
+        "ssGameId": 38622,
+        "art": "img/boxart/snes/38622.webp",
+        "artRegion": "eu"
+      }
+    ]
+  },
+  {
+    "hue": 350,
+    "tag": "Action",
+    "title": "Konami & Capcom Arcade Action",
+    "blurb": "The 16-bit arcade shelf: two Castlevanias, four Mega Mans, and the SNES’s toughest knights.",
+    "games": [
+      {
+        "title": "Super Castlevania IV",
+        "year": "1992",
+        "developer": "Konami",
+        "blurb": "The Belmonts’ 16-bit debut, with eight-direction whipping and rotating Mode 7 stages. Europe got it in 1992, roughly a year after North America.",
+        "ssGameId": 2173,
+        "art": "img/boxart/snes/2173.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Castlevania: Vampire’s Kiss",
+        "year": "1996",
+        "developer": "Konami",
+        "blurb": "Known in North America as <cite>Castlevania: Dracula X</cite>. Europe got it under this title on 22 February 1996, five months after North America and half a year after Japan.",
+        "ssGameId": 2182,
+        "art": "img/boxart/snes/2182.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Super Ghouls ’n Ghosts",
+        "year": "1992",
+        "developer": "Capcom",
+        "blurb": "Arthur’s brutal 16-bit outing, complete with double jumping and armour that falls off. Europe: 10 December 1992, a full year after Japan.",
+        "ssGameId": 2180,
+        "art": "img/boxart/snes/2180.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Mega Man X",
+        "year": "1994",
+        "developer": "Capcom",
+        "blurb": "The series reborn in a darker future, with wall jumps, dash armour and the best soundtrack of the era. Europe: May 1994.",
+        "ssGameId": 2159,
+        "art": "img/boxart/snes/2159.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Mega Man X2",
         "year": "1995",
         "developer": "Capcom",
-        "blurb": "A direct sequel deepening the original’s dragon-transformation mechanics — never released in Europe."
+        "blurb": "The C4 chip sequel with wireframe bosses and three intercepting X-Hunters. Europe: 18 October 1995.",
+        "ssGameId": 2209,
+        "art": "img/boxart/snes/2209.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Tales of Phantasia",
+        "title": "Mega Man 7",
         "year": "1995",
-        "developer": "Wolf Team",
-        "blurb": "The first entry in the long-running Tales series — a Japan-only SNES release that never reached the West on this platform at all."
+        "developer": "Capcom",
+        "blurb": "The classic series’ only 16-bit entry, introducing Bass and Treble. Europe got it on 20 November 1995, published here by Laguna.",
+        "ssGameId": 2222,
+        "art": "img/boxart/snes/2222.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Live A Live",
-        "year": "1994",
-        "developer": "Square",
-        "blurb": "An anthology RPG spanning wildly different historical eras and playable characters — Japan-only until an official Western localization finally arrived in 2022, 28 years later."
+        "title": "Mega Man X3",
+        "year": "1996",
+        "developer": "Capcom",
+        "blurb": "The last Mega Man on the SNES, with Zero briefly playable. Europe: 15 May 1996, five months after North America.",
+        "ssGameId": 2191,
+        "art": "img/boxart/snes/2191.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Wild Guns",
+        "year": "1996",
+        "developer": "Natsume",
+        "blurb": "A gunslinging gallery shooter set in a strange sci-fi Wild West. Europe got it in 1996 from publisher Titus, a year after North America.",
+        "ssGameId": 2252,
+        "art": "img/boxart/snes/2252.webp",
+        "artRegion": "eu"
       }
     ]
   },
   {
     "hue": 205,
     "tag": "Shooter",
-    "title": "Run-and-Gun & Shooters",
-    "blurb": "Konami’s Contra and Gradius sequels anchor a chapter full of genuinely difficult SNES shoot-em-ups, several carrying real regional title changes.",
+    "title": "Shooters & Shmups",
+    "blurb": "The shmup shelf: Irem and Konami overheads, Compile’s verticals, and two PAL-only oddities.",
     "games": [
       {
-        "title": "Contra III: The Alien Wars",
-        "year": "1992",
-        "developer": "Konami",
-        "blurb": "Renamed Super Probotector: Alien Rebels in Europe, continuing the same robot-reskin censorship pattern the series carried on NES."
-      },
-      {
         "title": "Super R-Type",
-        "year": "1991",
+        "year": "1992",
         "developer": "Irem",
-        "blurb": "A launch-window SNES port of the brutally difficult arcade shoot-em-up, released the same year across all three regions."
+        "blurb": "Irem’s brutally difficult shooter arrived in the SNES’s first European year, on 4 June 1992, published here by Nintendo itself.",
+        "ssGameId": 2157,
+        "art": "img/boxart/snes/2157.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Axelay",
+        "title": "Super Probotector: Alien Rebels",
         "year": "1992",
         "developer": "Konami",
-        "blurb": "A vertical shooter alternating between two visual styles stage to stage, showing off the SNES’s Mode 7 scaling technique."
+        "blurb": "<cite>Contra III</cite> under its PAL name, with the human heroes swapped for robots to keep the censors calm. Europe: 12 September 1992.",
+        "ssGameId": 97413,
+        "art": "img/boxart/snes/97413.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Gradius III",
         "year": "1992",
         "developer": "Konami",
-        "blurb": "A home port of the arcade sequel, arriving in the West about two years after its original Japanese release."
+        "blurb": "The arcade sequel’s home port, with an easier difficulty setting that made it actually finishable. Europe got it in 1992.",
+        "ssGameId": 2361,
+        "art": "img/boxart/snes/2361.webp",
+        "artRegion": "us"
+      },
+      {
+        "title": "Parodius: Non-Sense Fantasy",
+        "year": "1992",
+        "developer": "Konami",
+        "badge": "PAL-only",
+        "blurb": "The <cite>Gradius</cite> parody with penguins and octopuses, retitled for Europe and released here on 1 December 1992. North America never got it at all.",
+        "ssGameId": 2243,
+        "art": "img/boxart/snes/2243.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Super Aleste",
         "year": "1992",
         "developer": "Compile",
-        "blurb": "Renamed Space Megaforce for its North American release, while Europe kept the original Japanese title, Super Aleste — a rare case of only one Western region getting a new name."
+        "blurb": "Compile’s vertical shooter kept its Japanese name in Europe, while North America renamed it <cite>Space Megaforce</cite>. Europe: 1992.",
+        "ssGameId": 2241,
+        "art": "img/boxart/snes/2241.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Axelay",
+        "year": "1993",
+        "developer": "Konami",
+        "blurb": "A console-original shooter alternating side and vertical perspectives, with some of the SNES’s most striking stages. Europe: 1993.",
+        "ssGameId": 2152,
+        "art": "img/boxart/snes/2152.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Cybernator",
         "year": "1993",
         "developer": "NCS Corporation",
-        "blurb": "Released in Japan the year before as Assault Suits Valken, with some story content trimmed for the Western Cybernator release."
+        "blurb": "<cite>Assault Suits Valken</cite> under its Western name, a mech shooter with weighty, deliberate controls. Europe: 1993.",
+        "ssGameId": 2348,
+        "art": "img/boxart/snes/2348.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Hagane: The Final Conflict",
-        "year": "1995",
-        "developer": "CAProduction",
-        "blurb": "An obscure but well-regarded ninja run-and-gun-platformer hybrid, reaching the West about a year after its Japanese release."
+        "title": "R-Type III: The Third Lightning",
+        "year": "1994",
+        "developer": "Tamtex",
+        "blurb": "The third R-Type kept the series’ reputation as the genre’s toughest customer. Europe: 1994.",
+        "ssGameId": 2416,
+        "art": "img/boxart/snes/2416.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Sunset Riders",
-        "year": "1993",
+        "title": "Pop’n TwinBee",
+        "year": "1994",
         "developer": "Konami",
-        "blurb": "A home conversion of Konami’s cowboy-themed arcade run-and-gun, released the same year across regions."
+        "badge": "PAL-only",
+        "blurb": "Konami’s cute candy-coloured shooter reached PAL territories in 1994 and skipped North America entirely, one of the SNES’s quiet Europe-only releases.",
+        "ssGameId": 2441,
+        "art": "img/boxart/snes/2441.webp",
+        "artRegion": "eu"
       }
     ]
   },
   {
     "hue": 335,
     "tag": "Fighting",
-    "title": "Beat-em-ups, Wrestling & Fighting",
-    "blurb": "Capcom’s Final Fight trilogy and Street Fighter II’s SNES ports anchor a chapter that also includes one game with three genuinely different regional titles.",
+    "title": "Beat-em-ups & Fighting",
+    "blurb": "The brawler boom: Final Fight, three Street Fighter IIs, censored and uncensored Mortal Kombats, and Rare’s British answer to them all.",
     "games": [
       {
-        "title": "Street Fighter II Turbo",
-        "year": "1993",
-        "developer": "Capcom",
-        "blurb": "An enhanced SNES-exclusive revision adding faster gameplay and the four boss characters as playable fighters."
-      },
-      {
-        "title": "Super Street Fighter II",
-        "year": "1994",
-        "developer": "Capcom",
-        "blurb": "Adds four new challengers to the roster, released the same year across all three regions."
-      },
-      {
-        "title": "Mortal Kombat II",
-        "year": "1994",
-        "developer": "Sculptured Software",
-        "blurb": "A home port of the arcade sequel, restoring blood via a code — unlike the heavily censored first game’s SNES port."
-      },
-      {
         "title": "Final Fight",
-        "year": "1991",
+        "year": "1992",
         "developer": "Capcom",
-        "blurb": "A home conversion of Capcom’s arcade beat-em-up landmark, released in Europe the year after Japan."
+        "blurb": "Capcom’s arcade brawler came to Europe on 10 December 1992, two years after Japan, missing the co-op and one stage but keeping the Haggar legacy.",
+        "ssGameId": 2257,
+        "art": "img/boxart/snes/2257.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Final Fight 2",
         "year": "1993",
         "developer": "Capcom",
-        "blurb": "A SNES-original sequel skipping arcades entirely, released the same year across regions."
+        "blurb": "An SNES-exclusive sequel that skipped arcades entirely, adding two-player co-op and a world tour. Europe: 1993.",
+        "ssGameId": 2386,
+        "art": "img/boxart/snes/2386.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Final Fight 3",
-        "year": "1995",
+        "title": "Street Fighter II: The World Warrior",
+        "year": "1992",
         "developer": "Capcom",
-        "blurb": "The trilogy’s closer, adding selectable special moves and a genuinely large character roster for the genre."
+        "blurb": "The port that sold SNES consoles by the million. Europe waited until 17 December 1992, five months after Japan.",
+        "ssGameId": 2162,
+        "art": "img/boxart/snes/2162.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+        "title": "Street Fighter II Turbo",
+        "year": "1993",
+        "developer": "Capcom",
+        "blurb": "The Hyper Fighting upgrade with faster speed and the four bosses playable, the SNES’s definitive version for years. Europe: August 1993.",
+        "ssGameId": 2176,
+        "art": "img/boxart/snes/2176.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Super Street Fighter II",
+        "year": "1994",
+        "developer": "Capcom",
+        "blurb": "Four new challengers joined the roster of sixteen. Europe got it in 1994, the same year as the rest of the world.",
+        "ssGameId": 2201,
+        "art": "img/boxart/snes/2201.webp",
+        "artRegion": "eu",
+        "badge": "PAL-optimised"
+      },
+      {
+        "title": "Teenage Mutant Hero Turtles IV: Turtles in Time",
         "year": "1992",
         "developer": "Konami",
-        "blurb": "Released in Europe as Teenage Mutant Hero Turtles IV, continuing the same UK broadcast-driven rename the franchise carried on other platforms."
+        "blurb": "Renamed for European shelves like every Hero Turtles release, because British TV said so. The best turtles brawler, out in Europe in 1992.",
+        "ssGameId": 2183,
+        "art": "img/boxart/snes/2183.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Brawl Brothers",
-        "year": "1992",
+        "year": "1993",
         "developer": "Jaleco",
-        "blurb": "Released in Japan as Rushing Beat Ran and in Europe as Rival Turf! 2, tying it to an earlier Jaleco beat-em-up despite no such numbering in Japan or North America."
+        "blurb": "Known in Japan as <cite>Rushing Beat Ran</cite> and in Europe as <cite>Rival Turf! 2</cite>, a rename that tied it to a game it was barely related to. Europe: 1993.",
+        "ssGameId": 2483,
+        "art": "img/boxart/snes/2483.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "The Ninja Warriors",
+        "title": "Mortal Kombat",
+        "year": "1993",
+        "developer": "Sculptured Software",
+        "blurb": "The infamous censored port: grey sweat instead of blood, under Nintendo’s strict content policy. Europe: 28 October 1993.",
+        "ssGameId": 2178,
+        "art": "img/boxart/snes/2178.webp",
+        "artRegion": "eu",
+        "badge": "PAL-optimised"
+      },
+      {
+        "title": "Mortal Kombat II",
         "year": "1994",
-        "developer": "Natsume",
-        "blurb": "An unusually scattered regional rollout: Japan’s The Ninja Warriors Again, North America’s plain The Ninja Warriors, and Europe’s Ninja Warriors: The New Generation are all the same game."
+        "developer": "Sculptured Software",
+        "blurb": "The sequel arrived with the blood restored, and Europe got it on 9 September 1994, days after North America.",
+        "ssGameId": 2200,
+        "art": "img/boxart/snes/2200.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Killer Instinct",
+        "year": "1995",
+        "developer": "Rare",
+        "blurb": "Rare’s combo-heavy fighter, made in Twycross, England, and a genuine playground phenomenon. Europe: 22 September 1995.",
+        "ssGameId": 2155,
+        "art": "img/boxart/snes/2155.webp",
+        "artRegion": "eu",
+        "badge": "PAL-optimised"
       }
     ]
   },
@@ -307,55 +536,62 @@
     "hue": 155,
     "tag": "Puzzle",
     "title": "Puzzle & Party",
-    "blurb": "A Japan-only Panel de Pon became Tetris Attack for a Western audience that had no idea it wasn’t really a Tetris game at all.",
+    "blurb": "Puzzles and parties: Lemmings from Dundee, a Bomberman trilogy Europe got more of than America, and Kirby’s Puyo reskin.",
     "games": [
       {
-        "title": "Tetris Attack",
-        "year": "1996",
-        "developer": "Intelligent Systems",
-        "blurb": "Originally Japan’s character-driven puzzler Panel de Pon a year earlier — the Western version swapped in Yoshi’s Island characters and was branded around Tetris despite having no real connection to it."
-      },
-      {
-        "title": "Kirby’s Avalanche",
-        "year": "1995",
-        "developer": "Compile / HAL Laboratory",
-        "blurb": "A Western-exclusive reskin of Super Puyo Puyo with Kirby’s cast replacing the original characters — the only Kirby game never released in Japan."
-      },
-      {
-        "title": "Yoshi’s Cookie",
-        "year": "1993",
-        "developer": "Bullet-Proof Software",
-        "blurb": "An unusual case where the North American release actually preceded the Japanese one by about a month."
+        "title": "Lemmings",
+        "year": "1992",
+        "developer": "DMA Design",
+        "blurb": "Dundee’s finest, saving the lemmings from themselves one digger and one blocker at a time. Europe got the SNES version on 22 October 1992.",
+        "ssGameId": 2232,
+        "art": "img/boxart/snes/2232.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Super Bomberman",
         "year": "1993",
-        "developer": "Hudson Soft",
-        "blurb": "A four-player-capable entry that helped define the series’ multiplayer battle format for the 16-bit era."
+        "developer": "Produce!",
+        "blurb": "The first Bomberman to keep its own name in Europe, after years of being renamed <cite>Dynablaster</cite>. Four-player battles with the multitap. Europe: 1993.",
+        "ssGameId": 2297,
+        "art": "img/boxart/snes/2297.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Super Bomberman 2",
         "year": "1995",
-        "developer": "Hudson Soft",
-        "blurb": "Adds new power-ups and battle stages, released in the West about a year after Japan."
+        "developer": "Produce!",
+        "blurb": "The sequel added new power-ups and the first proper story mode. Europe: 23 February 1995.",
+        "ssGameId": 2322,
+        "art": "img/boxart/snes/2322.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Plok",
-        "year": "1993",
-        "developer": "Software Creations",
-        "blurb": "A British-developed platformer-puzzler hybrid about a detachable-limbed hero, released the same year in all three regions."
-      },
-      {
-        "title": "Uniracers",
-        "year": "1994",
-        "developer": "DMA Design",
-        "blurb": "A unicycle racer built entirely around chained stunt tricks, released in Europe the following year as Unirally — never released in Japan."
-      },
-      {
-        "title": "Wario’s Woods",
+        "title": "Super Bomberman 3",
         "year": "1995",
-        "developer": "Nintendo / Intelligent Systems",
-        "blurb": "This SNES version is distinct from the earlier NES release — Japan only ever got it via the Satellaview satellite service, never a retail cartridge."
+        "developer": "Produce!",
+        "badge": "PAL-only",
+        "blurb": "Five-player battles and a Japan-and-Europe-only release: North America never got it until 2019’s Switch Online reissue. Europe: 1995.",
+        "ssGameId": 2303,
+        "art": "img/boxart/snes/2303.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Kirby’s Ghost Trap",
+        "year": "1995",
+        "developer": "Compile / HAL Laboratory",
+        "blurb": "<cite>Kirby’s Avalanche</cite> under its PAL name: a <cite>Super Puyo Puyo</cite> reskin with Kirby trash-talking in full sentences. Europe: February 1995.",
+        "ssGameId": 2368,
+        "art": "img/boxart/snes/2368.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Tetris Attack",
+        "year": "1996",
+        "developer": "Intelligent Systems",
+        "blurb": "<cite>Panel de Pon</cite> reskinned with <cite>Yoshi’s Island</cite> characters and a <cite>Tetris</cite> licence it barely deserved. Europe: 28 November 1996.",
+        "ssGameId": 2559,
+        "art": "img/boxart/snes/2559.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -363,111 +599,265 @@
     "hue": 88,
     "tag": "Sports",
     "title": "Sports & Racing",
-    "blurb": "F-Zero and Super Mario Kart’s Mode 7 tracks anchor a chapter that also holds a surprising number of American-sports titles that made it to Europe anyway.",
+    "blurb": "Racing at launch and football as religion: F-Zero, Super Mario Kart, Top Gear and the ISS duology Europe called its own.",
     "games": [
       {
         "title": "F-Zero",
         "year": "1992",
         "developer": "Nintendo EAD",
-        "blurb": "A launch-window showcase for the SNES’s Mode 7 pseudo-3D scaling, and one of the earliest anti-gravity racers."
-      },
-      {
-        "title": "Super Mario Kart",
-        "year": "1992",
-        "developer": "Nintendo EAD",
-        "blurb": "The kart-racing genre’s true origin point, released the same year across all three regions."
+        "blurb": "Mode 7 anti-gravity racing, and one of the console’s defining launch games. Europe got it in 1992, in the machine’s first year here.",
+        "ssGameId": 2208,
+        "art": "img/boxart/snes/2208.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Pilotwings",
         "year": "1992",
-        "developer": "Nintendo EAD / Paradigm",
-        "blurb": "A flight-sim-adjacent launch title built to show off Mode 7’s scaling and rotation effects, Europe following about a year after Japan."
+        "developer": "Nintendo EAD",
+        "blurb": "The flight showcase that proved the SNES could do more than jump on enemies, with its mascot cameo in the helicopter stage. Europe: 1992.",
+        "ssGameId": 2280,
+        "art": "img/boxart/snes/2280.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Super Soccer",
+        "year": "1992",
+        "developer": "Human Entertainment",
+        "blurb": "A European launch title from Human, back when football on the SNES was still raw and strange. Europe: 1992.",
+        "ssGameId": 2301,
+        "art": "img/boxart/snes/2301.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Super Tennis",
+        "year": "1992",
+        "developer": "Tose",
+        "blurb": "One of the best tennis games of its generation, with Mode 7 courts and a season-long world circuit. Europe: 4 June 1992.",
+        "ssGameId": 2145,
+        "art": "img/boxart/snes/2145.webp",
+        "artRegion": "eu",
+        "badge": "PAL-optimised"
       },
       {
         "title": "Top Gear",
         "year": "1992",
         "developer": "Gremlin Interactive",
-        "blurb": "Released in Japan as Top Racer, a Mode 7 racer built by a British studio, published the same year across regions."
+        "blurb": "Built in Sheffield by Gremlin, and published by Kemco: a Mode 6 racing game that became a genuine PAL institution. Europe: 1992.",
+        "ssGameId": 2367,
+        "art": "img/boxart/snes/2367.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Rock n’ Roll Racing",
+        "title": "Super Mario Kart",
         "year": "1993",
-        "developer": "Silicon & Synapse",
-        "blurb": "An overhead combat racer from the studio that would later become Blizzard Entertainment, released only in the West."
-      },
-      {
-        "title": "NBA Jam",
-        "year": "1994",
-        "developer": "Iguana Entertainment",
-        "blurb": "A home conversion of the arcade basketball hit, released across Japan, North America, and Europe the same year — despite being an American sport."
-      },
-      {
-        "title": "Ken Griffey Jr. Presents Major League Baseball",
-        "year": "1994",
-        "developer": "Software Creations",
-        "blurb": "A North America-exclusive baseball title, never released in Japan or Europe."
+        "developer": "Nintendo EAD",
+        "blurb": "The kart-racing genre’s origin point, and Europe’s 1993 obsession. It arrived here on 21 January 1993, months after Japan and North America.",
+        "ssGameId": 2153,
+        "art": "img/boxart/snes/2153.webp",
+        "artRegion": "us",
+        "badge": "PAL-optimised"
       },
       {
         "title": "Madden NFL ’94",
         "year": "1993",
         "developer": "Visual Concepts",
-        "blurb": "Released in Japan under different NFL-free branding, this American-football sim still found its way to a genuine European PAL release."
+        "blurb": "American football on a continent that doesn’t play it, and yet here it is with a genuine PAL release on 19 November 1993.",
+        "ssGameId": 2507,
+        "art": "img/boxart/snes/2507.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "NBA Jam",
+        "year": "1994",
+        "developer": "Iguana Entertainment",
+        "blurb": "He’s on fire! The arcade basketball phenomenon reached Europe in 1994, a sport mismatch that never stopped anyone playing it.",
+        "ssGameId": 2261,
+        "art": "img/boxart/snes/2261.webp",
+        "artRegion": "eu"
       },
       {
         "title": "International Superstar Soccer",
         "year": "1995",
         "developer": "Konami",
-        "blurb": "A soccer sim released in the West about a year after its Japanese debut, notably getting a real North American release despite the sport’s smaller US audience."
+        "blurb": "The football simulation Europe deserved, with player names almost recognisable and commentary that became folklore. Europe: 1995.",
+        "ssGameId": 2324,
+        "art": "img/boxart/snes/2324.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "International Superstar Soccer Deluxe",
+        "year": "1996",
+        "developer": "Konami",
+        "blurb": "The expanded edition, and for many people the best 16-bit football game ever made. Europe got it in 1996.",
+        "ssGameId": 2274,
+        "art": "img/boxart/snes/2274.webp",
+        "artRegion": "eu"
       }
     ]
   },
   {
-    "hue": 42,
-    "tag": "Simulation",
-    "title": "Simulation & Strategy",
-    "blurb": "SimCity’s SNES port anchors a small chapter that includes three tactical RPGs that stayed in Japan for years, or forever.",
+    "hue": 220,
+    "tag": "Europe",
+    "title": "Made in Europe",
+    "blurb": "The games Europe built: Sheffield, Dundee, Guildford, Cologne and Paris all shipped SNES cartridges.",
     "games": [
       {
-        "title": "SimCity",
-        "year": "1991",
-        "developer": "Nintendo EAD / Maxis",
-        "blurb": "A console-exclusive redesign of the PC city-builder with a Mario-themed bonus mode, released the same year across all three regions."
-      },
-      {
-        "title": "Harvest Moon",
-        "year": "1997",
-        "developer": "Pack-in-Video",
-        "blurb": "One of the SNES’s last major releases anywhere, launching the farming-sim genre with a full day-and-season cycle."
-      },
-      {
-        "title": "Ogre Battle: The March of the Black Queen",
-        "year": "1995",
-        "developer": "Quest Corporation",
-        "blurb": "A tactics-RPG hybrid built around real-time troop movement across a war map, reaching North America two years after Japan — never released in Europe."
-      },
-      {
-        "title": "Front Mission",
-        "year": "1995",
-        "developer": "G-Craft",
-        "blurb": "A mecha tactical RPG that launched a long-running series — Japan-only on SNES; the West wouldn’t see the franchise until later entries on other platforms."
-      },
-      {
-        "title": "Tactics Ogre: Let Us Cling Together",
-        "year": "1995",
-        "developer": "Quest Corporation",
-        "blurb": "A landmark tactical RPG, Japan-only on SNES — its first Western release came three years later on PlayStation, deliberately timed to avoid clashing with Final Fantasy Tactics."
-      },
-      {
-        "title": "Uncharted Waters: New Horizons",
-        "year": "1994",
-        "developer": "Koei",
-        "blurb": "An Age-of-Exploration trading and naval-combat sim, released in North America the same year as Japan — never released in Europe."
+        "title": "Another World",
+        "year": "1992",
+        "developer": "Delphine Software",
+        "blurb": "Eric Chahi’s cinematic sci-fi adventure, rotoscoped and wordless, published on SNES in Europe in 1992 under the name it always had here.",
+        "ssGameId": 2179,
+        "art": "img/boxart/snes/2179.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Populous",
-        "year": "1991",
+        "year": "1992",
         "developer": "Bullfrog Productions",
-        "blurb": "A British-developed god-game classic, ported to SNES the same year across all three regions."
+        "blurb": "Guildford’s god game, the one that named a genre, ported to the SNES in Europe in 1992.",
+        "ssGameId": 2398,
+        "art": "img/boxart/snes/2398.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Flashback",
+        "year": "1993",
+        "developer": "Delphine Software",
+        "blurb": "Paul Cuisset’s rotoscoped conspiracy thriller, sold with the proud claim of being the number one CD-ROM game, though this cartridge had no CD at all. Europe: November 1993.",
+        "ssGameId": 2229,
+        "art": "img/boxart/snes/2229.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Mr. Nutz",
+        "year": "1993",
+        "developer": "Neon Studios",
+        "blurb": "A German-developed, Ocean-published platformer starring a squirrel with attitude years before that meant anything. Europe: November 1993.",
+        "ssGameId": 2227,
+        "art": "img/boxart/snes/2227.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Super Turrican",
+        "year": "1993",
+        "developer": "Factor 5",
+        "blurb": "Cologne’s answer to Metroid and Contra in one, with a grappling arm and a line of German hardware wizardry behind it. Europe: 1993.",
+        "ssGameId": 2326,
+        "art": "img/boxart/snes/2326.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Super Turrican 2",
+        "year": "1995",
+        "developer": "Factor 5",
+        "blurb": "The sequel leaned harder on Mode 7 set pieces and giant bosses, published by Ocean. Europe: 1995.",
+        "ssGameId": 2306,
+        "art": "img/boxart/snes/2306.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Zool: Ninja of the “Nth” Dimension",
+        "year": "1993",
+        "developer": "Gremlin Graphics",
+        "blurb": "Gremlin’s Chupa Chups-sponsored ninja, Europe’s mascot-platformer reply to Mario and Sonic. Europe: 13 September 1993.",
+        "ssGameId": 44316,
+        "art": "img/boxart/snes/44316.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Plok",
+        "year": "1994",
+        "developer": "Software Creations",
+        "blurb": "Made in Manchester, published in Europe by Nintendo itself: a limb-throwing hero with one of the SNES’s great soundtracks. Europe: 1994.",
+        "ssGameId": 2310,
+        "art": "img/boxart/snes/2310.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Unirally",
+        "year": "1995",
+        "developer": "DMA Design",
+        "blurb": "<cite>Uniracers</cite> under its PAL name, stunt-racing on one wheel from the studio that made Lemmings. Europe: 1995.",
+        "ssGameId": 2422,
+        "art": "img/boxart/snes/2422.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Theme Park",
+        "year": "1996",
+        "developer": "Bullfrog Productions",
+        "blurb": "Bullfrog’s park management sim, published on SNES by Ocean on 11 November 1996, remarkably late in the console’s European life.",
+        "ssGameId": 2199,
+        "art": "img/boxart/snes/2199.webp",
+        "artRegion": "de"
+      }
+    ]
+  },
+  {
+    "hue": 50,
+    "tag": "Comics",
+    "title": "European Comics & Toons",
+    "blurb": "The comics Europe grew up with, on the one console where Asterix, Tintin, the Smurfs and Lucky Luke all got 16-bit games.",
+    "games": [
+      {
+        "title": "Asterix",
+        "year": "1993",
+        "developer": "Infogrames",
+        "badge": "PAL-only",
+        "blurb": "The Gaul’s 16-bit debut, released only in Europe in 1993 by Infogrames, because the rest of the world had no idea who he was.",
+        "ssGameId": 2195,
+        "art": "img/boxart/snes/2195.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Asterix & Obelix",
+        "year": "1996",
+        "developer": "Infogrames",
+        "badge": "PAL-only",
+        "blurb": "Both Gauls playable at last, bashing Romans across the comics’ most famous set pieces. Europe: December 1996.",
+        "ssGameId": 2192,
+        "art": "img/boxart/snes/2192.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "The Smurfs",
+        "year": "1994",
+        "developer": "Infogrames",
+        "badge": "PAL-only",
+        "blurb": "Smurf-collecting platforming out of the Peyo universe, released in Europe on 1 December 1994 and never in North America, because the Smurfs mattered here.",
+        "ssGameId": 2249,
+        "art": "img/boxart/snes/2249.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Tintin in Tibet",
+        "year": "1995",
+        "developer": "Infogrames",
+        "badge": "PAL-only",
+        "blurb": "Hergé’s snowbound rescue, played straight and sincere, out in Europe on 14 December 1995.",
+        "ssGameId": 2184,
+        "art": "img/boxart/snes/2184.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Tintin: Prisoners of the Sun",
+        "year": "1997",
+        "developer": "Infogrames",
+        "badge": "PAL-only",
+        "blurb": "The Peru adventure, from the seven crystal balls to the temple of the sun. Europe: 9 February 1997.",
+        "ssGameId": 2275,
+        "art": "img/boxart/snes/2275.webp",
+        "artRegion": "fr"
+      },
+      {
+        "title": "Lucky Luke",
+        "year": "1997",
+        "developer": "Infogrames",
+        "badge": "PAL-only",
+        "blurb": "The lonesome cowboy’s SNES outing, shooting faster than his own shadow. One of the SNES’s last European releases, 1997.",
+        "ssGameId": 2204,
+        "art": "img/boxart/snes/2204.webp",
+        "artRegion": "eu"
       }
     ]
   },
@@ -475,223 +865,160 @@
     "hue": 285,
     "tag": "Licensed",
     "title": "Licensed, Movie & TV Tie-ins",
-    "blurb": "Capcom and Konami’s Disney and superhero tie-ins remain some of the best-regarded licensed games of the 16-bit era.",
+    "blurb": "The licensed shelf, better than its reputation: Capcom’s Disney run, Ocean’s Jurassic Park and Konami’s Gotham.",
     "games": [
-      {
-        "title": "Disney’s Aladdin",
-        "year": "1994",
-        "developer": "Capcom",
-        "blurb": "Widely considered one of the best licensed platformers ever made, released in North America the year before its European and Japanese debuts."
-      },
-      {
-        "title": "The Lion King",
-        "year": "1994",
-        "developer": "Westwood Studios",
-        "blurb": "A famously difficult platformer built around the film’s key scenes, released across Europe and North America the same year."
-      },
       {
         "title": "Batman Returns",
         "year": "1993",
         "developer": "Konami",
-        "blurb": "A beat-em-up/platformer hybrid tied to the Tim Burton sequel, released the same year across all three regions."
+        "blurb": "Konami’s brawler built on the Burton film, with Batmobile and Batskiff stages between the beat-em-up levels. Europe: 1993.",
+        "ssGameId": 2213,
+        "art": "img/boxart/snes/2213.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Goof Troop",
         "year": "1993",
         "developer": "Capcom",
-        "blurb": "A cooperative puzzle-adventure directed by a young Shinji Mikami, years before he created Resident Evil."
-      },
-      {
-        "title": "The Addams Family",
-        "year": "1992",
-        "developer": "Ocean Software",
-        "blurb": "A British-developed platformer that reached North America about eight months before its own European release."
-      },
-      {
-        "title": "Tiny Toon Adventures: Buster Busts Loose!",
-        "year": "1993",
-        "developer": "Konami",
-        "blurb": "A well-regarded platformer starring the Tiny Toons cast, released in Europe about six months after Japan."
-      },
-      {
-        "title": "X-Men: Mutant Apocalypse",
-        "year": "1994",
-        "developer": "Capcom",
-        "blurb": "A licensed beat-em-up/platformer letting players swap between five X-Men, released in Europe the year after North America."
+        "blurb": "A co-op puzzle-adventure directed by a young Shinji Mikami, years before he made Resident Evil. Europe: 25 November 1993.",
+        "ssGameId": 2210,
+        "art": "img/boxart/snes/2210.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Jurassic Park",
         "year": "1993",
         "developer": "Ocean Software",
-        "blurb": "A licensed tie-in blending on-foot action with first-person raptor-hunting sections, released the same year worldwide."
+        "blurb": "Manchester-made: top-down action with first-person raptor hunting inside buildings. Europe: 29 December 1993, after the film but before the hype died.",
+        "ssGameId": 2193,
+        "art": "img/boxart/snes/2193.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "The Magical Quest Starring Mickey Mouse",
+        "year": "1993",
+        "developer": "Capcom",
+        "blurb": "Capcom’s Disney platformer with the costume system: a wizard’s robe, a fire-fighting suit and climbing gear. Europe: March 1993.",
+        "ssGameId": 2237,
+        "art": "img/boxart/snes/2237.webp",
+        "artRegion": "eu"
+      },
+      {
+        "title": "Tiny Toon Adventures: Buster Busts Loose!",
+        "year": "1993",
+        "developer": "Konami",
+        "blurb": "A genuinely well-built platformer starring the Tiny Toons cast, with weird minigames between stages. Europe: 1993.",
+        "ssGameId": 2250,
+        "art": "img/boxart/snes/2250.webp",
+        "artRegion": "eu"
       },
       {
         "title": "The Great Circus Mystery Starring Mickey & Minnie",
         "year": "1994",
         "developer": "Capcom",
-        "blurb": "Released in Japan as Magical Adventure 2 — unusually, Europe’s release actually preceded North America’s by a few months."
-      }
-    ]
-  },
-  {
-    "hue": 168,
-    "tag": "Curios",
-    "title": "Cult Classics & Deep Cuts",
-    "blurb": "Earthworm Jim’s absurdist run-and-gun sits alongside a run of Japan-only Square and Human Entertainment titles that stayed unlocalized for decades.",
-    "games": [
+        "blurb": "The Magical Quest’s two-player sequel, chasing Baron Pete through the circus. Europe: 1994.",
+        "ssGameId": 2407,
+        "art": "img/boxart/snes/2407.webp",
+        "artRegion": "eu"
+      },
       {
-        "title": "Earthworm Jim",
+        "title": "Disney’s Aladdin",
         "year": "1994",
-        "developer": "Shiny Entertainment",
-        "blurb": "A surreal run-and-gun starring a sentient earthworm in a robotic supersuit, released the same year across Europe and North America."
+        "developer": "Capcom",
+        "blurb": "Capcom’s Aladdin, widely considered the best of the many games that shipped alongside the film. Europe: 27 January 1994, weeks after North America.",
+        "ssGameId": 2170,
+        "art": "img/boxart/snes/2170.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Earthworm Jim 2",
-        "year": "1996",
-        "developer": "Shiny Entertainment",
-        "blurb": "A stranger, more level-design-experimental sequel, released in Europe the year after North America."
+        "title": "Disney’s The Lion King",
+        "year": "1994",
+        "developer": "Westwood Studios",
+        "blurb": "Westwood’s notoriously difficult platformer, playing the film’s key scenes in order. Europe: December 1994.",
+        "ssGameId": 2189,
+        "art": "img/boxart/snes/2189.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Zombies Ate My Neighbors",
-        "year": "1993",
-        "developer": "LucasArts",
-        "blurb": "A cooperative horror-comedy shooter parodying B-movie monster tropes, released the same year across Europe and North America."
-      },
-      {
-        "title": "ActRaiser 2",
-        "year": "1993",
-        "developer": "Quintet",
-        "blurb": "Drops the original’s city-building sections entirely in favor of pure action, released in Europe the year after North America."
-      },
-      {
-        "title": "Clock Tower",
+        "title": "X-Men: Mutant Apocalypse",
         "year": "1995",
-        "developer": "Human Entertainment",
-        "blurb": "A pioneering point-and-click survival horror game, Japan-only on SNES — its own sequel wouldn’t reach the West until PlayStation, years later."
-      },
-      {
-        "title": "Bahamut Lagoon",
-        "year": "1996",
-        "developer": "Square",
-        "blurb": "A tactical RPG with dragon-riding mechanics, never officially localized anywhere — only reachable through a long-standing fan translation."
-      },
-      {
-        "title": "Star Ocean",
-        "year": "1996",
-        "developer": "tri-Ace",
-        "blurb": "The series’ Japan-only SNES debut — the West’s first taste of it came 12 years later via a PSP remake."
-      },
-      {
-        "title": "Umihara Kawase",
-        "year": "1994",
-        "developer": "TNN",
-        "blurb": "A cult physics-platformer built entirely around a stretchy fishing line, Japan-only on SNES and largely unknown in the West for decades."
-      },
-      {
-        "title": "Robotrek",
-        "year": "1994",
-        "developer": "Quintet",
-        "blurb": "Released in Japan as Slapstick, this robot-building RPG reached North America the same year — but never Europe."
-      }
-    ]
-  },
-  {
-    "hue": 235,
-    "tag": "RPG",
-    "title": "More RPGs & Genre Hybrids",
-    "blurb": "A second helping of console RPGs and genre-blending curios, several of which stopped at North America and never crossed to Europe.",
-    "games": [
-      {
-        "title": "The 7th Saga",
-        "year": "1993",
-        "developer": "Produce!",
-        "blurb": "Released in Japan as Elnard, this six-hero RPG reached North America the same year — but never Europe."
-      },
-      {
-        "title": "Lufia & the Fortress of Doom",
-        "year": "1993",
-        "developer": "Neverland",
-        "blurb": "Released in Japan as Estpolis Denki, launching a series that would return with a well-regarded prequel two years later — never released in Europe."
-      },
-      {
-        "title": "Lufia II: Rise of the Sinistrals",
-        "year": "1996",
-        "developer": "Neverland",
-        "blurb": "A prequel widely considered a major leap over the original, reaching North America the year after its Japanese release."
-      },
-      {
-        "title": "E.V.O.: Search for Eden",
-        "year": "1993",
-        "developer": "Almanic Corporation",
-        "blurb": "An evolution-themed action-RPG letting players guide a creature from fish to dinosaur to mammal — never released in Europe."
-      },
-      {
-        "title": "Prince of Persia",
-        "year": "1992",
-        "developer": "Tose",
-        "blurb": "A home port of the rotoscoped PC platformer classic, released the same year across all three regions."
-      },
-      {
-        "title": "Shadowrun",
-        "year": "1993",
-        "developer": "Beam Software",
-        "blurb": "A cyberpunk-fantasy RPG based on the tabletop game — a completely separate, unrelated adaptation from the same-year Sega Genesis game sharing its name and license."
+        "developer": "Capcom",
+        "blurb": "Five playable mutants, each with their own stages and moves, structured like a fighting game wearing a beat-em-up’s clothes. Europe: 1995.",
+        "ssGameId": 2296,
+        "art": "img/boxart/snes/2296.webp",
+        "artRegion": "eu"
       }
     ]
   },
   {
     "hue": 15,
-    "tag": "Novelty",
-    "title": "Multiplayer, Novelty & Peripheral Games",
-    "blurb": "Argonaut’s Super FX chip games anchor a chapter closing on Star Fox 2, a finished game that didn’t officially ship until 2017.",
+    "tag": "Hardware",
+    "title": "Super FX, Blasters & the 22-Year Sequel",
+    "blurb": "Mouse, bazooka, Super FX and id Software: the hardware and 3D experiments, closing on a sequel that shipped 22 years late.",
     "games": [
       {
         "title": "Mario Paint",
         "year": "1992",
         "developer": "Nintendo EAD",
-        "blurb": "A mouse-and-pad peripheral bundle turning the SNES into a drawing and music-composition tool, released the same year worldwide."
+        "blurb": "The SNES Mouse bundle: drawing, stamping and a 16-bit music composer that made producers out of everyone. Europe: 10 December 1992.",
+        "ssGameId": 2294,
+        "art": "img/boxart/snes/2294.webp",
+        "artRegion": "eu"
       },
       {
-        "title": "Super Scope 6",
-        "year": "1992",
-        "developer": "Nintendo",
-        "blurb": "A light-gun peripheral bundle of six mini-games, with North America getting the Super Scope itself before Japan or Europe."
+        "title": "Nintendo Scope 6",
+        "year": "1993",
+        "developer": "Nintendo / Intelligent Systems",
+        "blurb": "The Super Scope’s six bundled games, renamed for European shelves. Europe: 27 August 1993.",
+        "ssGameId": 19217,
+        "art": "img/boxart/snes/19217.webp",
+        "artRegion": "us"
+      },
+      {
+        "title": "Starwing",
+        "year": "1993",
+        "developer": "Nintendo EAD / Argonaut Software",
+        "blurb": "<cite>Star Fox</cite> under its PAL name, renamed for a European trademark conflict: the Super FX chip’s debut, turning the SNES into a 3D machine overnight. Europe: June 1993.",
+        "ssGameId": 19196,
+        "art": "img/boxart/snes/19196.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Stunt Race FX",
         "year": "1994",
         "developer": "Nintendo EAD / Argonaut Software",
-        "blurb": "Released in Japan as Wild Trax, this Super FX chip-powered racer used chunky 3D polygon models years before it was common on consoles."
-      },
-      {
-        "title": "Star Fox",
-        "year": "1993",
-        "developer": "Nintendo EAD / Argonaut Software",
-        "blurb": "The Super FX chip’s flagship showcase, turning the SNES into a passable 3D rail-shooter machine, released the same year worldwide."
-      },
-      {
-        "title": "Star Fox 2",
-        "year": "2017",
-        "developer": "Nintendo EAD / Argonaut Software",
-        "blurb": "Completed and ready to ship in 1995, then shelved when Nintendo judged its visuals would look dated next to the incoming PlayStation and Saturn — it finally released 22 years later, bundled with the SNES Classic Edition."
+        "blurb": "Known in Japan as <cite>Wild Trax</cite>: chunky polygonal trucks and buggies, wobbling through Mode 7 at a stubborn frame rate. Europe: 1994.",
+        "ssGameId": 2501,
+        "art": "img/boxart/snes/2501.webp",
+        "artRegion": "eu"
       },
       {
         "title": "Wolfenstein 3D",
         "year": "1994",
         "developer": "id Software",
-        "blurb": "A heavily censored SNES port removing Nazi imagery and blood entirely to meet Nintendo’s content policy — a striking contrast to the uncensored PC original, which was itself restricted in Germany for decades."
+        "blurb": "Imagineer commissioned id’s port, and Nintendo’s content policy sanded off the blood and the swastikas. Europe: 1994.",
+        "ssGameId": 2244,
+        "art": "img/boxart/snes/2244.webp",
+        "artRegion": "us"
       },
       {
-        "title": "DOOM",
+        "title": "Doom",
         "year": "1995",
         "developer": "Sculptured Software",
-        "blurb": "A technically ambitious port of id Software’s FPS landmark, built to run on hardware never designed for it — a genuine engineering feat even with the compromises required."
+        "blurb": "The Super FX 2 port, running id’s landmark on hardware never meant for it, published in Europe by Ocean. Europe: 26 October 1995.",
+        "ssGameId": 2190,
+        "art": "img/boxart/snes/2190.webp",
+        "artRegion": "us"
       },
       {
-        "title": "Mortal Kombat",
-        "year": "1993",
-        "developer": "Sculptured Software",
-        "blurb": "The infamous SNES port that removed blood entirely under Nintendo’s content policy — the Sega Genesis version’s now-legendary blood code had no SNES equivalent."
+        "title": "Star Fox 2",
+        "year": "2017",
+        "developer": "Nintendo EAD / Argonaut Software",
+        "badge": "2017 release",
+        "blurb": "Finished in 1995, then shelved so it wouldn’t sit next to the incoming PlayStation generation. Europe finally got it on 29 September 2017, on the SNES Classic Edition, 22 years late.",
+        "ssGameId": 136591,
+        "art": "img/boxart/snes/136591.webp",
+        "artRegion": "eu"
       }
     ]
   }

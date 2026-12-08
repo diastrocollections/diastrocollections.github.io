@@ -74,7 +74,7 @@
 
 .chapter { --hue: 217; }
 
-.hero { isolation: isolate; padding-top: clamp(64px, 10vw, 100px); }
+.hero { isolation: isolate; }
 .hero .wrap { position: relative; z-index: 2; }
 
 .hero::before {

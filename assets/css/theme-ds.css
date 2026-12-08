@@ -297,10 +297,12 @@
 .hero .eyebrow {
   background: var(--surface);
   border: 2px solid var(--bezel);
-  border-bottom-width: 5px; /* 2px border + 3px ledge */
+  border-bottom-width: 5px;
+  /* 2px border + 3px ledge */
   border-radius: 22px;
   padding: 6px 16px 6px 12px;
-  margin-bottom: 17px; /* the ledge now takes 3px of the usual 20px gap */
+  margin-bottom: 17px;
+  /* the ledge now takes 3px of the usual 20px gap */
   color: var(--ink);
   gap: 14px;
 }
@@ -347,7 +349,8 @@
   border-radius: 0.28em;
   transform: rotate(-1.8deg);
   border-bottom: 0.09em solid #1F4FAE;
-  margin: 0.05em 0 -0.04em; /* the ledge sits in the bottom margin, as the shadow did */
+  margin: 0.05em 0 -0.04em;
+  /* the ledge sits in the bottom margin, as the shadow did */
 }
 
 :root[data-theme="dark"] .hero h1 em {
@@ -369,10 +372,12 @@
 .hero-meta .stat {
   background: var(--surface);
   border: 3px solid var(--bezel);
-  border-bottom-width: 8px; /* 3px border + 5px ledge */
+  border-bottom-width: 8px;
+  /* 3px border + 5px ledge */
   border-radius: 16px;
   padding: 10px 18px 12px;
-  margin-bottom: -5px; /* the ledge hangs below, as the shadow did */
+  margin-bottom: -5px;
+  /* the ledge hangs below, as the shadow did */
 }
 
 /* ---------- Chapters & cards ---------- */
@@ -386,7 +391,8 @@
 .chapter-num {
   letter-spacing: 0.01em;
   width: 58px;
-  height: 63px; /* 58px button + 5px ledge, as the bottom border */
+  height: 63px;
+  /* 58px button + 5px ledge, as the bottom border */
   border-radius: 29px;
   justify-content: center;
   color: #fff;
@@ -399,7 +405,6 @@
 }
 
 .chapter-title {
-  font-size: clamp(1.6rem, 3.6vw, 2.4rem);
   font-weight: 800;
   line-height: 1.05;
 }

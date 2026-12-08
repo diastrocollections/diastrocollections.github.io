@@ -76,7 +76,6 @@
 
 /* Hero always renders on a fixed dark chassis, independent of site theme */
 .hero {
-  padding-top: clamp(64px, 10vw, 100px);
   background: #14100C;
   color: #F2EEE5;
   isolation: isolate;

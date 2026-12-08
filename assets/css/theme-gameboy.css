@@ -138,7 +138,6 @@
 .hero {
   background: linear-gradient(180deg, var(--lcd-a), var(--lcd-b));
   border-bottom: 4px solid var(--ink);
-  padding-top: clamp(64px, 10vw, 104px);
 }
 
 .hero::before {
@@ -323,7 +322,7 @@
 
 .hero-meta {
   border-top: none;
-  padding: 14px 20px;
+  padding: 8px 24px 12px;
   gap: 30px;
   border: 3px solid var(--ink);
   --edge: 3px;
@@ -343,6 +342,10 @@
 
 .hero-meta .label {
   color: #A9C92C;
+  /* Pulls the words closer to the numbers above them without touching flow,
+     so the stat heights — and with them the green panel's size and position —
+     stay exactly as they were. Tune the -2px to taste. */
+  translate: 0 -2px;
 }
 
 :root[data-theme="dark"] .hero-meta .label {
@@ -550,7 +553,6 @@
 }
 
 .chapter-title {
-  font-size: clamp(1rem, 2.2vw, 1.35rem);
   line-height: 1.35;
 }
 
@@ -588,15 +590,6 @@
   --grip: color-mix(in srgb, var(--line-strong) 80%, transparent);
 }
 
-/* No hover effect: the cards carry box art now and are informational, not
-   interactive — the art tile is the clickable part, and it has its own hover
-   treatment. Overrides base.css's lift; the offset shadow stays put (it is
-   drawn by ::before, whose hover shift went away with this rule). */
-.card:hover {
-  transform: none;
-  box-shadow: none;
-}
-
 .card-idx {
   align-self: flex-start;
   font-family: var(--font-display);
@@ -613,70 +606,10 @@
 
 /* ---------- Box art ---------- */
 
-/* Colour of the box-art tile's hover magnifier: the chapter hue with its
-   lightness lifted to 68%, so it stays above the 3:1 non-text minimum over
-   the tile scrim (brightness 0.55 + rgb(0 0 0 / 0.72) is ~2% luminance) in
-   every chapter colour, light or dark mode. */
-.chapter {
-  --card-zoom: hsl(var(--hue) var(--sat) 68%);
-}
-
-/* Three columns on desktop, two on tablet, one below — the same breakpoints
-   as the NES grid, so Collections switch columns at the same widths. The chip
-   arithmetic for this theme: "No. 100" in Silkscreen (70px with padding) and
-   the longest badge, "Super Game Boy", in DotGothic16 (102px with padding)
-   need 178px of text column to share a line; the text column is ~70% of the
-   card, so the pair fits from cards of ~307px. In the 3-column band that is
-   true from roughly a 1032px viewport: between 940px and 1032px the badge
-   wraps under the number (on the 25 of 100 cards that carry one). If that
-   ever bothers the eye, raise the 940px breakpoint towards 1032. */
-.grid {
-  grid-template-columns: 1fr;
-}
-
-@media (min-width: 780px) {
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (min-width: 940px) {
-  .grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
 /* The tile gets the same 2px pixel-step corners as the rest of the theme.
    The focus ring survives the clip: base.css draws it inside the tile. */
 .card-art {
   clip-path: var(--px-2);
-}
-
-/* The hover magnifier takes the chapter colour (see --card-zoom above for
-   why it is not plain --chapter-ink). */
-.card-art-zoom {
-  color: var(--card-zoom);
-}
-
-/* Square Game Boy boxes are much shorter than the NES's portrait boxes, so
-   the head beside the art is regularly taller than the art itself — and the
-   base layout's stacked meta (developer over year) made it taller still,
-   leaving the meta hanging under a long title. One line, mid-dot separated
-   like the non-box-art cards, keeps the head compact. The NES theme keeps
-   the stacked form: its boxes are tall enough that the head never outgrows
-   them.
-   Plain inline flow, not a flex row: in a row, a long developer string
-   ("Nintendo R&D1 / Pax Softnica") is squeezed to fill the line and pushes
-   the year span to the row's right edge — mid-line, misaligned. As inline
-   text the pair just wraps like a sentence: the year stays glued behind
-   the developer (or drops to the next line at the left edge). */
-.card-top-main .card-meta {
-  display: block;
-}
-
-.card-top-main .card-meta span + span::before {
-  content: "·";
-  margin: 0 0.45em;
 }
 
 /* Box-art viewer: the same pixel-step frame as the cards, in the clicked

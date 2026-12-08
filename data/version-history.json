@@ -1,9 +1,50 @@
 [
   {
+    "version": "3.3.0",
+    "type": "minor",
+    "date": "2026-11-28",
+    "current": true,
+    "sections": [
+      {
+        "heading": "Content update: <a href=\"/gbc/\">Game Boy Color</a> and <a href=\"/snes/\">SNES</a>",
+        "bullets": [
+          {
+            "text": "<strong>Box art added.</strong> That’s 4 out of 15 Collections now with box art. The rest will follow after each content rewrite, because I don’t want to fetch box art for games I will likely replace."
+          },
+          {
+            "text": "Chapter 1 of the SNES Collection is now hand-written."
+          }
+        ]
+      },
+      {
+        "heading": "Box-art card layout polished",
+        "bullets": [
+          {
+            "text": "<strong>On <a href=\"/snes/\">SNES</a> cards with a badge</strong> (like “PAL-ONLY”), the badge sits at the right end of the full-width number bar, and the bar stretches right up to it."
+          },
+          {
+            "text": "I had to do quite some <strong>refactoring</strong> in the box art mechanism. I think it was a bad idea to build a box art system that only applied to 1 or 2 Collections at first. I built them into the Collection CSS at first, but broke a lot when I moved them into `base.css`. Interesting beginner mistake, I think, and one that AI couldn’t prevent. <strong>But that’s exactly what makes this process so fun!</strong> I can learn from my mistakes, even when I’m not the one writing all the code."
+          }
+        ]
+      },
+      {
+        "heading": "Under the hood & smaller improvements",
+        "bullets": [
+          {
+            "text": "<strong>All box art is now in WebP format.</strong> Using WebP makes the box art about one-quarter the size over PNG. When extrapolating that to 15 Collections, that keeps the total project size at about 115 MB instead of 500 MB! Every game’s record also notes which region’s box its scan shows, so the European-first choice is documented per game."
+          },
+          {
+            "text": "<strong>Various layout improvements</strong> to multiple Collections. I tweaked the <strong>hero sections</strong> in particular, making them more compact and manageable, especially on smaller screens. Tweaked font sizes here and there for optical consistency."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "version": "3.2.0",
     "type": "minor",
     "date": "2026-11-27",
-    "current": true,
+    "current": false,
     "sections": [
       {
         "heading": "Box art comes to the NES and Game Boy!",
@@ -36,7 +77,7 @@
     "current": false,
     "sections": [
       {
-        "heading": "GBC Collection progress update",
+        "heading": "<a href=\"/gbc/\">Game Boy Color Collection</a> progress update",
         "bullets": [
           {
             "text": "<strong>Chapter 2 now fully hand-written:</strong> “Mario, Link &amp; Wario in Colour” on the <a href=\"/gbc/\">Game Boy Color Collection</a> now tells its stories in my own words. 10 chapters to go."
@@ -162,7 +203,6 @@
       }
     ]
   },
-
   {
     "version": "2.4.0",
     "type": "minor",
